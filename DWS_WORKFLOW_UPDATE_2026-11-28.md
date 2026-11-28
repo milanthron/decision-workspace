@@ -40,3 +40,7 @@ For new-opportunity discovery, each run searches only since the previous schedul
 ## Folder and document link handoff
 
 When a DWS workflow step authorizes folder or document creation, use the DWS Google Drive folder structure and existing opportunity or packet folders as the storage and review path. Record the opportunity-folder URL, packet-folder URL, and links to each document or spreadsheet created or updated. The post-run email must include those links alongside the source link, candidate status, blockers, and next step. Routine discovery still remains link-first and metadata-first and does not create packet documents unless explicitly authorized.
+
+## Production transition
+
+The DWS workflow is now live. Scheduled research uses the production Google Drive structure under the DWS root folder, including State Ops and Federal Ops year/month folders and their production opportunity key spreadsheets. Retired test workbooks and test spreadsheets must not be used, updated, or cited. Qualifying candidates are linked to production opportunity folders and included in the post-run email with source, folder, packet, and created/updated document links.
