@@ -139,15 +139,19 @@ DW consumes `shared-crm-identity.json` v0.2.0 and follows `crm_operations.md` fo
 
 The DWS workspace research cycle runs on weekdays at 11:00 AM America/Chicago.
 
-Each run:
+Each run uses a rolling discovery window:
 
-- Searches only the previous five calendar days, within the broader 30-day initial-discovery rule.
-- Uses link-first and metadata-first discovery.
-- Deduplicates and verifies candidate identity and dates.
-- Preserves SUB/PARTNER as the default posture.
-- Does not perform broad historical scans, download large solicitation packages, create registrations, write opportunity records to Drive, or sync to HubSpot during discovery unless a separate approved handoff applies.
-- Sends the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, and blockers.
-- Sends a short no-candidate email when no qualifying candidate is found, including the next review action.
+- Search only notices published since the previous scheduled DWS run.
+- Use a maximum lookback of three calendar days.
+- Monday covers notices published since Friday.
+- Tuesday through Friday cover notices published since the prior scheduled run.
+- Do not use a 30-day or broad historical window for new-opportunity discovery.
+- Use link-first and metadata-first discovery.
+- Deduplicate and verify candidate identity and dates.
+- Preserve SUB/PARTNER as the default posture.
+- Do not perform broad historical scans, download large solicitation packages, create registrations, write opportunity records to Drive, or sync to HubSpot during discovery unless a separate approved handoff applies.
+- Send the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, and blockers.
+- Send a short no-candidate email when no qualifying candidate is found, including the next review action.
 
 The next-step email is a workflow handoff. It does not constitute approval to register, contact a prime, submit a response, or send outreach.
 
