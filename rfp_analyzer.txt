@@ -149,10 +149,11 @@ Each run uses a rolling discovery window:
 - Use link-first and metadata-first discovery.
 - Deduplicate and verify candidate identity and dates.
 - Preserve SUB/PARTNER as the default posture.
-- Do not perform broad historical scans, download large solicitation packages, create registrations, write opportunity records to Drive, or sync to HubSpot during discovery unless a separate approved handoff applies.
-- Use the DWS Google Drive folder structure and existing opportunity and packet folders as the storage and review path when a workflow step authorizes folder or document creation.
-- Record the Drive opportunity-folder URL, packet-folder URL, and links to every document or spreadsheet created or updated.
-- Send the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, blockers, the Drive opportunity-folder link, the packet-folder link, and links to any documents or spreadsheets created or updated.
+- Do not perform broad historical scans or create registrations, and do not sync to HubSpot unless a separate approved handoff applies.
+- The live workflow uses the production Google Drive structure under the DWS root folder, including State Ops and Federal Ops folders and their year/month organization.
+- Use the production opportunity key spreadsheets in those folders. Never use, update, or cite retired test workbooks or test spreadsheets.
+- For each qualifying candidate, create or use the appropriate production opportunity folder, link it from the production index, and record the Drive opportunity-folder URL, packet-folder URL, and links to every document or spreadsheet created or updated.
+- Send the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, blockers, the production Drive opportunity-folder link, the packet-folder link, and links to any documents or spreadsheets created or updated.
 - Send a short no-candidate email when no qualifying candidate is found, including the next review action and any folder or document links created during the run.
 
 The next-step email is a workflow handoff. It does not constitute approval to register, contact a prime, submit a response, or send outreach.
