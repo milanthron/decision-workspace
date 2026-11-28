@@ -135,6 +135,22 @@ DW consumes `shared-crm-identity.json` v0.2.0 and follows `crm_operations.md` fo
 - Use the shared HubSpot review queues: known `cintman_campaign_name` records are research-sourced; unknown campaign names belong in `Needs Research Assignment - Companies` or `Needs Research Assignment - Contacts` for human review. Never auto-delete or silently assign those records.
 - Never invent contacts; only use contacts present in the Company_Profile, RFx source, or other explicitly cited authoritative source.
 
+## Scheduled discovery and next-step handoff
+
+The DWS workspace research cycle runs on weekdays at 11:00 AM America/Chicago.
+
+Each run:
+
+- Searches only the previous five calendar days, within the broader 30-day initial-discovery rule.
+- Uses link-first and metadata-first discovery.
+- Deduplicates and verifies candidate identity and dates.
+- Preserves SUB/PARTNER as the default posture.
+- Does not perform broad historical scans, download large solicitation packages, create registrations, write opportunity records to Drive, or sync to HubSpot during discovery unless a separate approved handoff applies.
+- Sends the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, and blockers.
+- Sends a short no-candidate email when no qualifying candidate is found, including the next review action.
+
+The next-step email is a workflow handoff. It does not constitute approval to register, contact a prime, submit a response, or send outreach.
+
 ## Subcontractor-first packet triage
 
 The default pursuit posture is **SUB/PARTNER**, even when the company could technically appear in a prime response. Do not read every file in a solicitation package by default.
