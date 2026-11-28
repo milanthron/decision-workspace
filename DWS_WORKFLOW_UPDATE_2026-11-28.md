@@ -37,3 +37,6 @@ For new-opportunity discovery, each run searches only since the previous schedul
 - Historical predecessor, award, and subcontractor research remains a separate second-pass activity.
 - Each run sends the owner a next-step email with candidate links, status, blockers, and the action needed to move each candidate forward.
 
+## Folder and document link handoff
+
+When a DWS workflow step authorizes folder or document creation, use the DWS Google Drive folder structure and existing opportunity or packet folders as the storage and review path. Record the opportunity-folder URL, packet-folder URL, and links to each document or spreadsheet created or updated. The post-run email must include those links alongside the source link, candidate status, blockers, and next step. Routine discovery still remains link-first and metadata-first and does not create packet documents unless explicitly authorized.
