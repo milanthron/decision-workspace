@@ -23,3 +23,17 @@ This change set applies the approved Decision Workspace workflow rules to the re
 - `rfp_analyzer.txt`
 - `Prime_Landscape_Addon.json.txt`
 - `RFI-Triage-Intellegence.txt`
+
+
+## Schedule amendment
+
+The recurring DWS research schedule now runs Monday through Friday at 11:00 AM America/Chicago.
+
+For new-opportunity discovery, each run searches only since the previous scheduled run, with a maximum lookback of three calendar days:
+
+- Monday covers notices published since Friday.
+- Tuesday through Friday cover notices published since the prior scheduled run.
+- The 30-day and broad historical windows do not apply to recurring new-opportunity discovery.
+- Historical predecessor, award, and subcontractor research remains a separate second-pass activity.
+- Each run sends the owner a next-step email with candidate links, status, blockers, and the action needed to move each candidate forward.
+
