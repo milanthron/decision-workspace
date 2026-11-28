@@ -1,11 +1,11 @@
-﻿{
+{
   "meta": {
     "schema_name": "Addon_Framework",
     "schema_version": "1.1",
     "addon_id": "PRIME_LANDSCAPE_ANALYSIS",
     "addon_name": "Prime Landscape Analysis",
     "created_utc": "2026-02-18T00:00:00Z",
-    "notes": "v1.1 adds competition intensity signal, explicit tiering rules, and explicit merge targets for deterministic insertion."
+    "notes": "v1.2 adds recent-first discovery, adaptive predecessor-history bounds, profile-only exclusion, default Sub/Partner posture, and Mentor-Protégé-first ranking."
   },
   "enablement": {
     "config_key": "prime_landscape.enabled",
@@ -104,7 +104,11 @@
       {
         "signal_id": "PLA_COMPETITION_INTENSITY",
         "title": "Competition Intensity",
-        "values_allowed": ["LOW", "MODERATE", "HIGH"],
+        "values_allowed": [
+          "LOW",
+          "MODERATE",
+          "HIGH"
+        ],
         "icon_mapping": {
           "LOW": "🟢",
           "MODERATE": "🟡",
@@ -150,7 +154,11 @@
           "competition_intensity_signal",
           "competition_intensity_rationale"
         ],
-        "signal_values": ["LOW", "MODERATE", "HIGH"]
+        "signal_values": [
+          "LOW",
+          "MODERATE",
+          "HIGH"
+        ]
       },
       {
         "step_id": "PLA_3_CLASSIFY_VENDORS",
@@ -240,5 +248,40 @@
     "public_only_sources": true,
     "require_source_location_for_each_email": true,
     "if_contact_not_found": "Return role-based targeting guidance instead of fabricating a person/email"
+  },
+  "historical_triage_policy": {
+    "recent_vendor_partner_lookback": "12 months by default",
+    "opportunity_specific_predecessor_lookback": "Extend as far back as needed after a recent candidate is selected to identify prior winners, primes, subcontractors, and partnership paths.",
+    "broad_historical_scan": false,
+    "historical_awards_phase": "second pass only"
+  },
+  "candidate_retention_rule": {
+    "exclusion_authority": "active company profile exclusions and hard stops only",
+    "do_not_exclude_for": [
+      "large opportunity size",
+      "apparent prime-only structure",
+      "adjacent NAICS or PSC",
+      "unclear initial Cintman role",
+      "need for existing curriculum or materials"
+    ],
+    "default_posture": "SUB/PARTNER and PRIME",
+    "required_role_fields": [
+      "potential_cintman_role",
+      "potential_value_added",
+      "likely_counterpart",
+      "capability_wedge",
+      "evidence_needed",
+      "guardrails_or_eligibility_concerns"
+    ]
+  },
+  "mentor_protege_priority": {
+    "rank_first_when_evidenced": [
+      "active or documented Mentor-Protégé program",
+      "prime seeking protégés or small-business partners",
+      "relevant smaller subcontractor",
+      "HUB or other profile-relevant small business",
+      "reseller or channel partner"
+    ],
+    "evidence_rule": "Require public evidence; never infer an unverified relationship."
   }
 }
