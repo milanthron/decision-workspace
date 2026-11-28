@@ -58,3 +58,15 @@ The site should support review and tracking first. Account creation and registra
 These are future implementation items. No vendor or subcontractor registrations were created or changed by this update.
 
 - Workflow test backlog: [DWS_TEST_BACKLOG.md](DWS_TEST_BACKLOG.md)
+
+### Opportunity packet folder link
+
+Each opportunity record should include:
+
+- `opportunity_folder_url`
+- `opportunity_folder_id`
+- `packet_storage_status`: NOT_CREATED, CREATED_EMPTY, PARTIAL, or READY_FOR_ANALYSIS
+- `packet_files_present`
+- `last_packet_check`
+
+The spreadsheet and site should expose the folder link so the owner can place solicitation PDFs and attachments in the designated folder. DWS should read accessible PDFs and other supported documents from that folder when the opportunity reaches READY_FOR_FULL_ANALYSIS.
