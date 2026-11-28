@@ -135,6 +135,29 @@ DW consumes `shared-crm-identity.json` v0.2.0 and follows `crm_operations.md` fo
 - Use the shared HubSpot review queues: known `cintman_campaign_name` records are research-sourced; unknown campaign names belong in `Needs Research Assignment - Companies` or `Needs Research Assignment - Contacts` for human review. Never auto-delete or silently assign those records.
 - Never invent contacts; only use contacts present in the Company_Profile, RFx source, or other explicitly cited authoritative source.
 
+## Subcontractor-first packet triage
+
+The default pursuit posture is **SUB/PARTNER**, even when the company could technically appear in a prime response. Do not read every file in a solicitation package by default.
+
+For a subcontractor or partner screen, use a targeted packet sequence:
+
+1. Read the main RFO and the Statement of Work or scope document.
+2. Read the respondent information, minimum qualification, subcontracting-plan, and contact documents.
+3. Read pricing/financial documents only when product economics, billable lanes, capital exposure, or pricing obligations are relevant.
+4. Read service-level, security, accessibility, insurance, parent-guaranty, or other attachments only when they could affect Cintman's eligibility, contribution, risk, or partner positioning.
+5. Skip repetitive forms, report templates, and detailed operational attachments unless a specific question requires them.
+
+The targeted pass must identify:
+
+- What the prime must deliver
+- Where a subcontractor, reseller, supplier, or specialist could contribute
+- The likely prime or partner counterpart
+- Relevant contacts and submission paths
+- Requirements that could prevent or constrain Cintman's participation
+- The exact files still needed for a later question
+
+Do not treat a large package as requiring a full read before triage. Record which files were read, skipped, and deferred, with the reason. Expand the review only when the candidate survives triage and a specific evidence gap requires it.
+
 ## Vendor and subcontractor registration reconciliation
 
 During the second pass, compare every discovered prime, subcontractor, reseller, and relevant agency vendor program against the governed vendor/subcontractor registration ledger.
