@@ -1,6 +1,6 @@
-﻿{
-  "framework_name": "RFI_Triage_Intellegence_Framework",  
-"version": "5.1",
+{
+  "framework_name": "RFI_Triage_Intellegence_Framework",
+  "version": "5.2",
   "purpose": "Profile-driven, LLM-assisted RFI evaluation system designed for small businesses pursuing subcontract and partnership-led growth.",
   "philosophy": {
     "rfi_definition": "RFIs are positioning and relationship tools, not bid filters.",
@@ -36,7 +36,7 @@
     },
     "dimensions": {
       "agency_exposure": {
-        "weight": 0.20,
+        "weight": 0.2,
         "description": "Strategic value of agency access."
       },
       "prime_ecosystem_potential": {
@@ -44,11 +44,11 @@
         "description": "Likelihood of large integrator involvement."
       },
       "shaping_influence": {
-        "weight": 0.20,
+        "weight": 0.2,
         "description": "Early acquisition stage and influence opportunity."
       },
       "capability_alignment": {
-        "weight": 0.20,
+        "weight": 0.2,
         "description": "Match to company capabilities (direct or adjacent)."
       },
       "recompete_signal": {
@@ -57,10 +57,22 @@
       }
     },
     "tier_thresholds": {
-      "tier_1": { "min": 4.0, "max": 5.0 },
-      "tier_2": { "min": 3.0, "max": 3.9 },
-      "tier_3": { "min": 2.0, "max": 2.9 },
-      "monitor": { "min": 0.0, "max": 1.9 }
+      "tier_1": {
+        "min": 4,
+        "max": 5
+      },
+      "tier_2": {
+        "min": 3,
+        "max": 3.9
+      },
+      "tier_3": {
+        "min": 2,
+        "max": 2.9
+      },
+      "monitor": {
+        "min": 0,
+        "max": 1.9
+      }
     }
   },
   "modules": {
@@ -82,7 +94,8 @@
         "prime_potential_score",
         "suggested_prime_targets",
         "prime_engagement_flag"
-      ]
+      ],
+      "mentor_protege_priority": "Prioritize evidence-backed Mentor-Protégé programs, primes seeking protégés or small-business partners, relevant smaller subcontractors, HUB partners, and resellers."
     },
     "recompete_intelligence_layer": {
       "intent": "Detect incumbent or follow-on signals for early capture.",
@@ -128,21 +141,31 @@
         "input_dataset": {
           "source_name": "string",
           "total_rows_evaluated": "integer",
-          "filters_applied": ["string"]
+          "filters_applied": [
+            "string"
+          ]
         }
       },
       "profile_lens": {
         "capability_clusters": [
           {
             "cluster_name": "string",
-            "keywords": ["string"],
+            "keywords": [
+              "string"
+            ],
             "notes": "string"
           }
         ],
-        "target_agencies": ["string"],
-        "target_industries": ["string"],
+        "target_agencies": [
+          "string"
+        ],
+        "target_industries": [
+          "string"
+        ],
         "delivery_strategy_preference": "prime|sub|hybrid|unknown",
-        "assumptions_used": ["string"]
+        "assumptions_used": [
+          "string"
+        ]
       },
       "opportunity_evaluations": [
         {
@@ -163,34 +186,46 @@
               "agency_exposure": {
                 "score": "0-5",
                 "justification": "string",
-                "evidence_phrases": ["string"],
+                "evidence_phrases": [
+                  "string"
+                ],
                 "confidence": "low|medium|high"
               },
               "prime_ecosystem_potential": {
                 "score": "0-5",
                 "justification": "string",
-                "evidence_phrases": ["string"],
+                "evidence_phrases": [
+                  "string"
+                ],
                 "confidence": "low|medium|high"
               },
               "shaping_influence": {
                 "score": "0-5",
                 "justification": "string",
-                "evidence_phrases": ["string"],
+                "evidence_phrases": [
+                  "string"
+                ],
                 "confidence": "low|medium|high"
               },
               "capability_alignment": {
                 "score": "0-5",
                 "alignment_type": "direct|adjacent|weak|unknown",
-                "mapped_profile_clusters": ["string"],
+                "mapped_profile_clusters": [
+                  "string"
+                ],
                 "justification": "string",
-                "evidence_phrases": ["string"],
+                "evidence_phrases": [
+                  "string"
+                ],
                 "confidence": "low|medium|high"
               },
               "recompete_signal": {
                 "score": "0-5",
                 "signal_type": "none|possible|clear",
                 "justification": "string",
-                "evidence_phrases": ["string"],
+                "evidence_phrases": [
+                  "string"
+                ],
                 "confidence": "low|medium|high"
               }
             },
@@ -201,19 +236,31 @@
             "award_research_recommended": "boolean",
             "prime_mapping_recommended": "boolean",
             "networking_outreach_recommended": "boolean",
-            "metadata_missing": ["string"],
-            "profile_gap_impacted": ["string"]
+            "metadata_missing": [
+              "string"
+            ],
+            "profile_gap_impacted": [
+              "string"
+            ]
           },
           "recommended_actions": {
             "response_depth": "full|light|monitor",
             "response_intent": "positioning|shaping|teaming|learning",
             "outreach_targets": {
               "government_poc": "boolean",
-              "prime_targets": ["string"],
-              "oem_or_partner_targets": ["string"]
+              "prime_targets": [
+                "string"
+              ],
+              "oem_or_partner_targets": [
+                "string"
+              ]
             },
-            "clarifying_questions": ["string"],
-            "next_steps_7_days": ["string"]
+            "clarifying_questions": [
+              "string"
+            ],
+            "next_steps_7_days": [
+              "string"
+            ]
           }
         }
       ]
@@ -225,5 +272,40 @@
     "no_static_capability_filters": true,
     "rfis_not_delivery_validations": true,
     "human_review_required": true
+  },
+  "discovery_window": {
+    "initial_discovery": "Only notices originally published within the previous 30 calendar days",
+    "applies_to": [
+      "RFI",
+      "Sources Sought",
+      "pre-solicitation",
+      "active solicitation"
+    ],
+    "first_pass": "Link-first and metadata-first; no downloads or Drive writes",
+    "historical_awards": "Second pass only after a recent candidate is selected"
+  },
+  "historical_triage": {
+    "recent_vendor_partner_landscape": "12-month default lookback",
+    "opportunity_specific_predecessor_research": "Extend as far back as contract duration or recompetition history requires",
+    "broad_site_scan": false
+  },
+  "candidate_retention": {
+    "exclusion_authority": "Active company profile exclusions and hard stops only",
+    "default_posture": "SUB/PARTNER and PRIME",
+    "do_not_exclude_for": [
+      "size",
+      "apparent prime-only structure",
+      "adjacent NAICS or PSC",
+      "unclear initial role",
+      "need for existing curriculum or materials"
+    ],
+    "required_outputs": [
+      "potential Cintman role",
+      "potential value added",
+      "likely counterpart",
+      "capability wedge",
+      "evidence needed",
+      "guardrails or eligibility concerns"
+    ]
   }
 }
