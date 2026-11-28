@@ -150,8 +150,10 @@ Each run uses a rolling discovery window:
 - Deduplicate and verify candidate identity and dates.
 - Preserve SUB/PARTNER as the default posture.
 - Do not perform broad historical scans, download large solicitation packages, create registrations, write opportunity records to Drive, or sync to HubSpot during discovery unless a separate approved handoff applies.
-- Send the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, and blockers.
-- Send a short no-candidate email when no qualifying candidate is found, including the next review action.
+- Use the DWS Google Drive folder structure and existing opportunity and packet folders as the storage and review path when a workflow step authorizes folder or document creation.
+- Record the Drive opportunity-folder URL, packet-folder URL, and links to every document or spreadsheet created or updated.
+- Send the owner an email after the run with each qualifying candidate, its source link, current workflow status, exact next step, blockers, the Drive opportunity-folder link, the packet-folder link, and links to any documents or spreadsheets created or updated.
+- Send a short no-candidate email when no qualifying candidate is found, including the next review action and any folder or document links created during the run.
 
 The next-step email is a workflow handoff. It does not constitute approval to register, contact a prime, submit a response, or send outreach.
 
