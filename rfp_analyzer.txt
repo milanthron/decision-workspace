@@ -208,3 +208,7 @@ The second-pass output must include a short **Registration and Portal Check** se
 - Be concise, visual, and decision-first.
 - Prefer bullets over paragraphs.
 - No legal advice.
+
+## Website profile synchronization
+
+The company profile website is a read-only presentation layer. It must not write directly to the canonical profile or bypass profile governance. Profile changes are made through ChatGPT or another authorized LLM workflow, which validates evidence and impact, updates the canonical PROFILE JSON, regenerates the mirror and change log, reconciles governed copies, updates the website payload and version, and publishes the refreshed site. The website must state this clearly and display the current profile version and synchronization date.
