@@ -44,3 +44,18 @@ When a DWS workflow step authorizes folder or document creation, use the DWS Goo
 ## Production transition
 
 The DWS workflow is now live. Scheduled research uses the production Google Drive structure under the DWS root folder, including State Ops and Federal Ops year/month folders and their production opportunity key spreadsheets. Retired test workbooks and test spreadsheets must not be used, updated, or cited. Qualifying candidates are linked to production opportunity folders and included in the post-run email with source, folder, packet, and created/updated document links.
+
+## Canonical profile and website sync
+
+The company profile is canonical in the governed profile JSON and its regenerated human-readable mirror. The Decision Workspace website is a read-only presentation layer and must not write profile changes back to the canonical record.
+
+When an owner updates the profile through ChatGPT or another authorized LLM system:
+
+1. Validate the proposed change, evidence, affected sections, and downstream scoring or guardrail impact.
+2. Update the canonical profile JSON first.
+3. Regenerate the profile mirror and append the dated change-log entry.
+4. Reconcile the updated profile to the governed Drive/Project/Library copies.
+5. Update the website profile payload, profile version, and last-synchronized timestamp.
+6. Publish the site and verify that the read-only view reflects the new profile.
+
+The website must display a clear instruction that profile changes are made through the LLM governance workflow. This provider-neutral contract applies whether the authorized system is ChatGPT, Claude, Gemini, or another approved LLM.
