@@ -62,3 +62,7 @@ The website must display a clear instruction that profile changes are made throu
 ## Current profile synchronization record
 
 As of 2026-11-28, the canonical active profile records these key-personnel credentials as VERIFIED: PMP #1953276, CSP-SM, and PMC-VI. The website payload was corrected to match that canonical state after a stale embedded payload displayed CLIENT-ATTESTED labels. The deployed read-only site is now synchronized to the canonical profile. Future profile updates must regenerate the site payload from the canonical profile rather than editing an independent website copy.
+
+## Profile page navigation
+
+The read-only company profile now presents each primary section as a collapsible disclosure: Identity & Contact; Positioning & Pursuit Strategy; Capabilities & Offerings; Procurement Identifiers; Evidence & Credibility; Delivery, Capacity & Economics; Guardrails & Decision Settings; and Enabled DWS Add-ons. A centered jump navigation is provided below the profile heading so users can move directly to any section without scrolling through the full profile.
