@@ -65,4 +65,8 @@ As of 2026-11-28, the canonical active profile records these key-personnel crede
 
 ## Profile page navigation
 
-The read-only company profile now presents each primary section as a collapsible disclosure: Identity & Contact; Positioning & Pursuit Strategy; Capabilities & Offerings; Procurement Identifiers; Evidence & Credibility; Delivery, Capacity & Economics; Guardrails & Decision Settings; and Enabled DWS Add-ons. A centered jump navigation is provided below the profile heading so users can move directly to any section without scrolling through the full profile.
+The read-only profile view presents each primary section as a collapsible disclosure: Identity & Contact; Positioning & Pursuit Strategy; Capabilities & Offerings; Procurement Identifiers; Evidence & Credibility; Delivery, Capacity & Economics; Guardrails & Decision Settings; and Enabled DWS Add-ons. A centered, sticky jump navigation remains available while scrolling and opens the selected disclosure without routing the user to another application view.
+
+The profile view retains the Company Profile navigation label and profile version. It displays a separate governed-page notice stating that the page can only be modified through the command-line workflow. The notice includes an Open Factoria to edit the profile action. The action opens ChatGPT with only `@factoria` prefilled, so the user can enter the requested change without implying that any change has already been made.
+
+The site uses browser Back and Forward navigation as the primary history controls; no competing in-app Back button is displayed.
