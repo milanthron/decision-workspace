@@ -70,3 +70,11 @@ The read-only profile view presents each primary section as a collapsible disclo
 The profile view retains the Company Profile navigation label and profile version. It displays a separate governed-page notice stating that the page can only be modified through the command-line workflow. The notice includes an Open Factoria to edit the profile action. The action opens ChatGPT with only `@factoria` prefilled, so the user can enter the requested change without implying that any change has already been made.
 
 The site uses browser Back and Forward navigation as the primary history controls; no competing in-app Back button is displayed.
+
+## Workflow guide and future updates
+
+The Workflows & Intakes page now reflects the seven-step DWS sequence: find or receive candidates; capture basic details; deduplicate and verify; triage against the profile; review only needed packet material; evaluate and recommend a path; and record the result. It also explains supported intake types, selective review boundaries, and the distinction between the canonical profile and the read-only Site.
+
+The page includes a human-readable color legend: blue for inputs, metadata, source material, evidence, or analysis; gold for verification, screening, triage, or attention; green for human-approved or usable review stages; and red for decisions, risks, exclusions, or control boundaries. Color is always paired with a text label.
+
+Future site update: add linked visual workflow maps for discovery, triage, packet review, evaluation, and recording after the workflow language is stable. The maps are intentionally not implemented in the current release.
