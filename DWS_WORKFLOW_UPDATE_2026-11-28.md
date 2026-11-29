@@ -77,4 +77,32 @@ The Workflows & Intakes page now reflects the seven-step DWS sequence: find or r
 
 The page includes a human-readable color legend: blue for inputs, metadata, source material, evidence, or analysis; gold for verification, screening, triage, or attention; green for human-approved or usable review stages; and red for decisions, risks, exclusions, or control boundaries. Color is always paired with a text label.
 
-Future site update: add linked visual workflow maps for discovery, triage, packet review, evaluation, and recording after the workflow language is stable. The maps are intentionally not implemented in the current release.
+The site now includes a first visual workflow map. Detailed linked maps for individual stages remain future work.
+
+## Current site additions
+
+The current Decision Workspace deployment also includes:
+
+- Opportunities as a collapsible navigation group containing Opportunity Intake, Opportunity Queue, and History.
+- Help & Information as a collapsible navigation group containing Workflows & Intakes.
+- Company Profile as a standalone navigation item.
+- Internal-owner chat actions on the Dashboard and below Decision Review: Open Factoria session and Open DWS session. Both open ChatGPT with only the relevant skill mention prefilled.
+- Collapsible controls that start closed after refresh.
+- Browser Back and Forward as the primary navigation controls.
+
+## Opportunity workflow map
+
+The visual map shows the opportunity path from discovery through recording:
+
+```mermaid
+flowchart TD
+  A[Discover or receive] --> B[Capture and normalize]
+  B --> C[Deduplicate, verify, and triage]
+  C --> G1{Approval Gate 1: select for deeper review}
+  G1 --> D[Stage and review needed materials]
+  D --> E[Evaluate and recommend SUB, PRIME, BOTH, or RFI path]
+  E --> G2{Approval Gate 2: record pursuit decision}
+  G2 --> F[Record report, history, evidence, and next step]
+```
+
+Application touchpoints represented in the map include the governed source catalog, SAM.gov, Texas ESBD/DIR, agency forecast pages, prime portals, Evidra research, DWS, the canonical profile JSON and mirror, Google Drive and Sheets, Gmail notifications, and governed CRM connections such as HubSpot. Factoria remains the governance layer for profile, site, and workflow changes.
