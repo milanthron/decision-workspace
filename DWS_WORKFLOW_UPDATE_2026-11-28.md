@@ -24,7 +24,6 @@ This change set applies the approved Decision Workspace workflow rules to the re
 - `Prime_Landscape_Addon.json.txt`
 - `RFI-Triage-Intellegence.txt`
 
-
 ## Schedule amendment
 
 The recurring DWS research schedule now runs Monday through Friday at 11:00 AM America/Chicago.
@@ -59,3 +58,7 @@ When an owner updates the profile through ChatGPT or another authorized LLM syst
 6. Publish the site and verify that the read-only view reflects the new profile.
 
 The website must display a clear instruction that profile changes are made through the LLM governance workflow. This provider-neutral contract applies whether the authorized system is ChatGPT, Claude, Gemini, or another approved LLM.
+
+## Current profile synchronization record
+
+As of 2026-11-28, the canonical active profile records these key-personnel credentials as VERIFIED: PMP #1953276, CSP-SM, and PMC-VI. The website payload was corrected to match that canonical state after a stale embedded payload displayed CLIENT-ATTESTED labels. The deployed read-only site is now synchronized to the canonical profile. Future profile updates must regenerate the site payload from the canonical profile rather than editing an independent website copy.
