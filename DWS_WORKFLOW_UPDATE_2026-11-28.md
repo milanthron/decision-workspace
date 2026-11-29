@@ -106,3 +106,6 @@ flowchart TD
 ```
 
 Application touchpoints represented in the map include the governed source catalog, SAM.gov, Texas ESBD/DIR, agency forecast pages, prime portals, Evidra research, DWS, the canonical profile JSON and mirror, Google Drive and Sheets, Gmail notifications, and governed CRM connections such as HubSpot. Factoria remains the governance layer for profile, site, and workflow changes.
+
+
+The workflow map now places touchpoints inside each stage box and uses representative visual badges for systems and artifacts, including SAM.gov, Texas ESBD/DIR, agency forecasts, prime portals, Evidra, DWS, canonical profile records, Google Drive, packet files, Compliance, Pricing, Gmail, and HubSpot. The badges are visual markers rather than substitute logos or claims of vendor endorsement.
