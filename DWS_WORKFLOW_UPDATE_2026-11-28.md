@@ -109,3 +109,9 @@ Application touchpoints represented in the map include the governed source catal
 
 
 The workflow map now places touchpoints inside each stage box and uses representative visual badges for systems and artifacts, including SAM.gov, Texas ESBD/DIR, agency forecasts, prime portals, Evidra, DWS, canonical profile records, Google Drive, packet files, Compliance, Pricing, Gmail, and HubSpot. The badges are visual markers rather than substitute logos or claims of vendor endorsement.
+
+## Workflow map view
+
+The Opportunity Workflow Map is now a separate item under Help & Information in the DWS navigation. Workflows & Intakes remains the explanatory workflow guide, while the separate map view presents the visual stage boxes, approval gates, and in-box application badges.
+
+The map follows the governed production pattern: each stage is a distinct box; touchpoints remain inside the related box; approval gates are visually distinct; representative application markers are paired with text labels; and color is supported by a legend rather than used alone.
