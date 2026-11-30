@@ -1,0 +1,24 @@
+{
+  "test_id": "DWS-BRAND-001",
+  "standard": "company-brand-profile-standard-v1.0",
+  "cases": [
+    {
+      "name": "cintman-approved-profile",
+      "company_id": "the-cintman-group",
+      "brand_profile_version": "1.0.0",
+      "expected": {"status": "approved", "logo_required": false, "font_fallback_disclosed": true, "private_fields_public": false}
+    },
+    {
+      "name": "missing-brand-fields",
+      "company_id": "test-company-neutral",
+      "brand_profile": null,
+      "expected": {"uses_governed_defaults": true, "uses_logo": false, "raw_urls_visible": false, "fallback_disclosed": true}
+    },
+    {
+      "name": "alternate-company-brand",
+      "company_id": "test-company-blue",
+      "brand_profile_version": "1.0.0-test",
+      "expected": {"same_report_standard": "DWS-STD-001", "no_code_change": true, "company_specific_branding": true}
+    }
+  ]
+}
