@@ -12,8 +12,10 @@
 - [ ] Headings remain with associated content; spacing, typography, links, and readable compact layout conform to the standard
 - [ ] Running headers/footers contain useful nonduplicative metadata, with no background fills; page numbering is automatic where supported or its limitation is disclosed
 - [ ] Registry matches heading IDs and links; test navigation
+- [ ] Manifest identifies opportunity/report/version, document and packet links, decision/posture/status, section registry, Appendix A, relationship-register sync, company/brand profile versions, and unresolved blockers
+- [ ] Report, relationship-intelligence, and opportunity-tracking artifacts validate against their schemas
 - [ ] Report and registry deposited in packet
-- [ ] Tracking record writeback verified
+- [ ] Tracking record writeback verified in the authoritative State or Federal index
 - [ ] Unresolved gates visible; no unsupported claims
 - [ ] Owner review and approval recorded
 - [ ] Selected execution mode recorded; quick-analysis and report-only runs did not mutate persistent history without authorization
@@ -22,6 +24,7 @@
 - [ ] Appendix A retains recommended and non-recommended primes, subcontractors, teaming partners, suppliers, adjacent ecosystem companies, historical award recipients, holds, exclusions, and further-research candidates, including NO-GO intelligence
 - [ ] Each Appendix A company has identity/website, discovery source, opportunity, evidence/verification, disposition/reason, relationship types/broader potential, capabilities, restrictions/conflicts, and recommended actions
 - [ ] Private relationship register upsert and discovery history verified; unresolved identities and failed writes flagged; no unauthorized CRM or outreach
+- [ ] Cross-system handoff fields include stable identity, provenance, opportunity, evidence, relationship/disposition, qualification, routing, and synchronization status
 - [x] Repeat-discovery deduplication test passed: existing identity reused, second observation appended, record count unchanged, zero duplicates
 - [ ] Appendix A and private-register links are recorded in the production manifest and section-link registry; report, manifest, registry, and private artifacts are read back successfully
 Do not advance when required checks fail. Phase 2 canonical brand-profile governance controls later brand revisions.
