@@ -70,6 +70,55 @@
           "verification_status"
         ]
       }
+    },
+    "appendix_a": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verification_status": {
+          "enum": [
+            "unverified",
+            "artifact_readback_verified",
+            "navigation_verified"
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "url",
+        "verification_status"
+      ]
+    },
+    "relationship_intelligence_register": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verification_status": {
+          "enum": [
+            "unverified",
+            "upsert_readback_verified"
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "url",
+        "verification_status"
+      ]
     }
   },
   "required": [
