@@ -1,5 +1,6 @@
-# DWS relationship intelligence standard v1.0
+# DWS relationship intelligence standard v1.1
 Owner approved 2026-11-29. Applies to formal landscape analysis, including NO-GO opportunities and award research.
+Release alignment: FACTORIA-CR-DWS-20261129-01; DWS-STD-001 v1.3 (2026-11-30).
 1. Retain every identified candidate with evidence, identity confidence, opportunity-specific disposition and reason, broader relationship hypothesis, and next research action. Never equate discovery with qualification or bid intent.
 2. Generate Appendix A — Extended Contractor and Partner Landscape as a separate native document in the opportunity packet; link it descriptively from the report contents and end appendix. Include priority, hold, excluded and adjacent candidates; record zero results explicitly. Preserve evidence and restrictions.
 3. Maintain a private central DWS Relationship Intelligence Register. Upsert by verified legal identity and domain or authoritative identifier; ambiguous identities require review, not automatic merge. Retain first/last discovery, source opportunities, dated observations, evidence, roles, capabilities, awards, contacts and public professional profiles, supplier registration and mentor-protege pathways, restrictions, relationship stage and next actions. Unknowns remain unknown. Opportunity-specific exclusions do not become global exclusions without evidence.
