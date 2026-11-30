@@ -1,82 +1,42 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DWS Analytical Report Manifest",
   "type": "object",
   "properties": {
-    "report_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "opportunity_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "version": {
-      "type": "string",
-      "minLength": 1
-    },
-    "document_url": {
-      "type": "string",
-      "format": "uri"
-    },
-    "registry_url": {
-      "type": "string",
-      "format": "uri"
-    },
-    "packet_url": {
-      "type": "string",
-      "format": "uri"
-    },
-    "brand_profile_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "status": {
-      "enum": [
-        "draft",
-        "blocked",
-        "review",
-        "approved"
-      ]
-    },
-    "decision": {
-      "enum": [
-        "GO",
-        "CONDITIONAL_GO",
-        "NO_GO"
-      ]
-    },
-    "posture": {
-      "enum": [
-        "PRIME",
-        "SUB_PARTNER",
-        "BOTH"
-      ]
-    },
-    "blockers": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "minLength": 1
-      }
-    },
-    "appendix_a_url": {
-      "type": "string",
-      "format": "uri",
-      "description": "Descriptive link to the separately persisted Appendix A landscape artifact."
-    },
-    "relationship_intelligence_register_url": {
-      "type": "string",
-      "format": "uri",
-      "description": "Private production link to the central DWS Relationship Intelligence Register."
-    }
+    "report_id": {"type": "string", "minLength": 1},
+    "opportunity_id": {"type": "string", "minLength": 1},
+    "version": {"type": "string", "minLength": 1},
+    "document_url": {"type": "string", "format": "uri"},
+    "packet_url": {"type": "string", "format": "uri"},
+    "registry_url": {"type": "string", "format": "uri"},
+    "appendix_a_url": {"type": "string", "format": "uri", "description": "Descriptive link to the separately persisted Appendix A landscape artifact."},
+    "relationship_intelligence_register_url": {"type": "string", "format": "uri", "description": "Private production link to the central DWS Relationship Intelligence Register."},
+    "decision": {"enum": ["GO", "CONDITIONAL_GO", "NO_GO"]},
+    "pursuit_posture": {"enum": ["PRIME", "SUB_PARTNER", "BOTH", "MONITOR", "PASS", "UNDECIDED"]},
+    "posture": {"enum": ["PRIME", "SUB_PARTNER", "BOTH"]},
+    "report_status": {"enum": ["DRAFT", "REVIEW", "APPROVED", "BLOCKED"]},
+    "status": {"enum": ["draft", "blocked", "review", "approved"]},
+    "relationship_intelligence_sync_status": {"enum": ["NOT_STARTED", "NOT_APPLICABLE", "PENDING", "VERIFIED", "BLOCKED"]},
+    "company_profile_version": {"type": "string", "minLength": 1},
+    "brand_profile_version": {"type": "string", "minLength": 1},
+    "blockers": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "unresolved_blockers": {"type": "array", "items": {"type": "string", "minLength": 1}}
   },
   "required": [
     "report_id",
     "opportunity_id",
     "version",
     "document_url",
-    "status",
     "decision",
-    "posture"
+    "pursuit_posture",
+    "report_status",
+    "packet_url",
+    "registry_url",
+    "appendix_a_url",
+    "relationship_intelligence_register_url",
+    "relationship_intelligence_sync_status",
+    "company_profile_version",
+    "brand_profile_version",
+    "unresolved_blockers"
   ]
 }
