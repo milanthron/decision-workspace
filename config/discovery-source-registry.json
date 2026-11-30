@@ -7,70 +7,90 @@
       "url": "https://sam.gov/",
       "purpose": "solicitation",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "public landing reachable",
+        "contract search execution untested"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "ESBD",
       "url": "https://www.txsmartbuy.gov/esbd",
       "purpose": "solicitation",
       "required": true,
-      "validation": "pending",
-      "authentication": "unknown",
+      "validation": "partial",
+      "authentication": "not required for public search",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "public form reachable; no sign-in required; date, keyword, class/item and CSV controls visible",
+        "form submission untested"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "SMARTBUY",
       "url": "https://www.txsmartbuy.gov/",
       "purpose": "state procurement",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "public landing reachable; ESBD and contract links visible",
+        "contract filters untested"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "DIR",
       "url": "https://dir.texas.gov/",
       "purpose": "technology procurement",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "public landing reachable; vendor and contract search visible",
+        "direct procurement endpoint and filters untested"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "SUBNET",
       "url": "https://subnet.sba.gov/",
       "purpose": "subcontracting",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "direct retrieval failed",
+        "alternative official route needed"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "SBA",
@@ -91,28 +111,36 @@
       "url": "https://www.usaspending.gov/",
       "purpose": "award intelligence",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "landing shell reachable",
+        "API or JS search required"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "FORECAST",
       "url": "https://acquisitiongateway.gov/",
       "purpose": "forecast",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "JavaScript required",
+        "browser-capable execution needed"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-11-30"
     },
     {
       "id": "AGENCY",
