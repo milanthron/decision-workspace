@@ -43,3 +43,8 @@
 
 # DWS-S13 | Evidence and Source Register
 {{DWS-S13_content}}
+
+## Running header
+{{company_name}} | DWS | {{opportunity_id}} | {{opportunity_title}} | {{agency}}
+## Running footer
+[Official solicitation]({{source_url}}) | [Opportunity packet]({{packet_url}}) | [Procurement contact]({{contact_uri}}) | {{version}} | {{revision_date}} | Internal use | {{page_number}}
