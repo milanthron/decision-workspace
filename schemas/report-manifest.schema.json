@@ -58,6 +58,16 @@
         "type": "string",
         "minLength": 1
       }
+    },
+    "appendix_a_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Descriptive link to the separately persisted Appendix A landscape artifact."
+    },
+    "relationship_intelligence_register_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Private production link to the central DWS Relationship Intelligence Register."
     }
   },
   "required": [
