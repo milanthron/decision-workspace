@@ -1,6 +1,6 @@
 # DWS Test Backlog
 
-**Updated:** 2026-11-28
+**Updated:** 2026-11-30
 
 This backlog records workflow behavior that still needs to be tested or connected. It does not change runtime behavior by itself.
 
@@ -55,6 +55,34 @@ This backlog records workflow behavior that still needs to be tested or connecte
 - Sub/Partner posture preserved.
 - Candidate links presented for owner review.
 - No document downloads or Drive writes performed.
+
+## Approved end-to-end workflow acceptance tests
+
+1. **Mode boundary test**
+   - Run quick analysis and confirm no persistent history mutation.
+   - Run report-only and confirm no persistent history mutation.
+   - Run formal analysis with authorized writeback and verify report, relationship register, tracker, and history readback.
+
+2. **Targeted document-review test**
+   - Identify the minimum solicitation documents needed for a subcontractor or prime decision.
+   - Confirm unnecessary packet files are not processed.
+   - Preserve evidence references and unknowns.
+
+3. **Discovery-lookback test**
+   - Confirm recurring daily discovery uses only the previous weekday and no more than three calendar days.
+   - Confirm Monday covers since Friday.
+   - Confirm secondary sources are not treated as official verification.
+
+4. **Pursuit-rule test**
+   - Confirm SUB/PARTNER is the default posture.
+   - Confirm PRIME or BOTH requires evidence-based justification.
+   - Confirm size, unclear role, or apparent prime-only scope does not create an arbitrary exclusion.
+   - Confirm RFI outputs remain RESPOND, MONITOR, or PASS.
+
+5. **Relationship-intelligence test**
+   - Confirm mentor-protégé opportunities are prioritized where verified.
+   - Confirm repeated discovery reuses the identity and appends observations.
+   - Confirm owner review remains the final approval gate.
 
 ## Later workflow tests
 
