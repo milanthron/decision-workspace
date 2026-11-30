@@ -7,6 +7,8 @@
 - [ ] Tracking record writeback verified
 - [ ] Unresolved gates visible; no unsupported claims
 - [ ] Owner review and approval recorded
+- [ ] Selected execution mode recorded; quick-analysis and report-only runs did not mutate persistent history without authorization
+- [ ] Production workflow used targeted document review, governed discovery sources, default SUB/PARTNER posture, RFI triage rules, and owner approval
 Do not advance when required checks fail. Phase 1 may defer branding only as an explicit phase 2 dependency.
 
 - [ ] Internal header/footer use verified brand colors, distinct useful metadata and descriptive clickable links; no visible raw URLs.
