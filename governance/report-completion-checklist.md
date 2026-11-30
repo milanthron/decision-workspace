@@ -1,7 +1,16 @@
 # Report completion gate
 - [ ] Native document populated with full applicable analysis and evidence
+- [ ] Dedicated title page present
+- [ ] Compact linked table of contents has a page break before and after it
+- [ ] Continuous analytical content follows; no unnecessary section page breaks
 - [ ] Document control and approved company branding
-- [ ] Native headings and linked contents
+- [ ] Native headings, stable section IDs, and linked contents
+- [ ] Registered prime dossiers, capability briefs, and other applicable subsections preserve stable anchors
+- [ ] Report distinguishes verified facts, source-reported information, judgments, assumptions, unverified information, qualification gaps, restrictions/conflicts, and recommended actions
+- [ ] No unsupported bidder or qualified-prime claims; corporate past performance is distinct from key-personnel experience
+- [ ] Tables used where they improve capability, qualification, risk, commercial, or teaming clarity
+- [ ] Headings remain with associated content; spacing, typography, links, and readable compact layout conform to the standard
+- [ ] Running headers/footers contain useful nonduplicative metadata, with no background fills; page numbering is automatic where supported or its limitation is disclosed
 - [ ] Registry matches heading IDs and links; test navigation
 - [ ] Report and registry deposited in packet
 - [ ] Tracking record writeback verified
@@ -9,11 +18,10 @@
 - [ ] Owner review and approval recorded
 - [ ] Selected execution mode recorded; quick-analysis and report-only runs did not mutate persistent history without authorization
 - [ ] Production workflow used targeted document review, governed discovery sources, default SUB/PARTNER posture, RFI triage rules, and owner approval
-Do not advance when required checks fail. Phase 1 may defer branding only as an explicit phase 2 dependency.
-
-- [ ] Internal header/footer use verified brand colors, distinct useful metadata and descriptive clickable links; no visible raw URLs.
-
-- [ ] Appendix A contains all identified candidates, including holds and exclusions, with evidence and opportunity-specific disposition; link from report and contents verified.
-- [ ] Private relationship register upsert and discovery history verified; unresolved identities and failed writes flagged; no unauthorized CRM or outreach.
-- [x] Repeat-discovery deduplication test passed: existing identity reused, second observation appended, record count unchanged, zero duplicates.
-- [ ] Appendix A and private-register links are recorded in the production manifest and section-link registry; report, manifest, registry, and private artifacts are read back successfully.
+- [ ] Appendix A is a separate native Google Doc in the packet and is linked from the report and contents
+- [ ] Appendix A retains recommended and non-recommended primes, subcontractors, teaming partners, suppliers, adjacent ecosystem companies, historical award recipients, holds, exclusions, and further-research candidates, including NO-GO intelligence
+- [ ] Each Appendix A company has identity/website, discovery source, opportunity, evidence/verification, disposition/reason, relationship types/broader potential, capabilities, restrictions/conflicts, and recommended actions
+- [ ] Private relationship register upsert and discovery history verified; unresolved identities and failed writes flagged; no unauthorized CRM or outreach
+- [x] Repeat-discovery deduplication test passed: existing identity reused, second observation appended, record count unchanged, zero duplicates
+- [ ] Appendix A and private-register links are recorded in the production manifest and section-link registry; report, manifest, registry, and private artifacts are read back successfully
+Do not advance when required checks fail. Phase 2 canonical brand-profile governance controls later brand revisions.
