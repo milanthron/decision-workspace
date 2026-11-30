@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "exception_id",
+    "run_id",
+    "code",
+    "source_id",
+    "observed",
+    "root_cause",
+    "corrective_action",
+    "status"
+  ],
+  "properties": {
+    "exception_id": {
+      "type": "string"
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^DWS-D00[1-9]$|^DWS-D01[0-3]$"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "observed": {
+      "type": "string"
+    },
+    "root_cause": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "corrective_action": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "OPEN",
+        "RESOLVED"
+      ]
+    },
+    "severity": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ]
+    }
+  }
+}
