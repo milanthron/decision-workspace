@@ -48,3 +48,7 @@
 {{company_name}} | DWS | {{opportunity_id}} | {{opportunity_title}} | {{agency}}
 ## Running footer
 [Official solicitation]({{source_url}}) | [Opportunity packet]({{packet_url}}) | [Procurement contact]({{contact_uri}}) | {{version}} | {{revision_date}} | Internal use | {{page_number}}
+
+## Appendix A | Extended Contractor and Partner Landscape
+[Review all identified contractors and partners]({{landscape_appendix_url}})
+{{landscape_summary_and_register_sync_status}}
