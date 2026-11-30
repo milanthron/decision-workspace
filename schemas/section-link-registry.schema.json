@@ -19,6 +19,7 @@
           "parent_section_id": {"type": ["string", "null"]},
           "heading_id": {"type": "string", "minLength": 1},
           "url": {"type": "string", "format": "uri"},
+          "direct_navigation_url": {"type": "string", "format": "uri", "description": "Direct navigation URL to the native heading anchor."},
           "verification_status": {"enum": ["unverified", "anchor_verified", "navigation_verified"]},
           "verified_at": {"type": "string", "format": "date-time"}
         },
@@ -31,6 +32,7 @@
         "title": {"type": "string", "minLength": 1},
         "url": {"type": "string", "format": "uri"},
         "document_id": {"type": "string", "minLength": 1},
+        "direct_navigation_url": {"type": "string", "format": "uri"},
         "verification_status": {"enum": ["unverified", "artifact_readback_verified", "navigation_verified"]},
         "verified_at": {"type": "string", "format": "date-time"}
       },
@@ -42,6 +44,7 @@
         "title": {"type": "string", "minLength": 1},
         "url": {"type": "string", "format": "uri"},
         "document_id": {"type": "string", "minLength": 1},
+        "direct_navigation_url": {"type": "string", "format": "uri"},
         "verification_status": {"enum": ["unverified", "upsert_readback_verified"]},
         "verified_at": {"type": "string", "format": "date-time"}
       },
