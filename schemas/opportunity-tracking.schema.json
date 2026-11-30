@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/milanthron/decision-workspace/blob/main/schemas/opportunity-tracking.schema.json",
+  "title": "DWS Production Opportunity Tracking Record",
+  "type": "object",
+  "required": ["record_id", "opportunity", "agency", "solicitation_id", "notice_type", "source_link", "packet_folder", "next_action_link", "next_action_details", "discovery_status", "recommended_posture"],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "opportunity": {"type": "string", "minLength": 1},
+    "agency": {"type": "string", "minLength": 1},
+    "solicitation_id": {"type": "string", "minLength": 1},
+    "notice_type": {"type": "string", "minLength": 1},
+    "source_link": {"$ref": "#/$defs/link"},
+    "packet_folder": {"$ref": "#/$defs/link"},
+    "next_action_link": {"$ref": "#/$defs/link"},
+    "next_action_details": {"type": "string"},
+    "posted": {"type": "string"},
+    "response_due": {"type": "string"},
+    "discovery_status": {"type": "string"},
+    "initial_triage": {"type": "string"},
+    "recommended_posture": {"enum": ["PRIME", "SUB/PARTNER", "BOTH", "MONITOR", "PASS", "UNDECIDED"]},
+    "report_status": {"enum": ["NOT_STARTED", "DRAFT", "REVIEW", "APPROVED", "BLOCKED", "NOT_APPLICABLE"]},
+    "report_link": {"$ref": "#/$defs/link"},
+    "appendix_a_link": {"$ref": "#/$defs/link"},
+    "relationship_intelligence_sync": {"enum": ["NOT_STARTED", "NOT_APPLICABLE", "PENDING", "VERIFIED", "BLOCKED"]},
+    "blockers": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "link": {
+      "type": "object",
+      "required": ["label", "url"],
+      "properties": {
+        "label": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "format": "uri"}
+      }
+    }
+  }
+}
