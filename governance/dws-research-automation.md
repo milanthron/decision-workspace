@@ -9,7 +9,7 @@ Release: FACTORIA-CR-DWS-20261129-01
 - Scheduler rule: update this automation in place; do not create a redundant DWS scheduler.
 
 ## Run contract
-- One-time first-run exception: on 2026-12-01 at 11:00 AM America/Chicago, discover across the preceding 21 calendar days. After that run, discover only since the previous scheduled run, with a maximum three-calendar-day lookback. Monday covers since Friday; Tuesday through Friday cover the prior scheduled interval.
+- One-time first-run exception: on 2026-11-30 at 1:30 PM America/Chicago, discover across the preceding 21 calendar days. After that run, discover only since the previous scheduled run, with a maximum three-calendar-day lookback. Monday covers since Friday; Tuesday through Friday cover the prior scheduled interval.
 - Use the governed source catalog and verify qualifying notices against authoritative sources.
 - Use production State/Federal indexes, year/month packet storage, and descriptive clickable artifact links.
 - Preserve quick-analysis, report-only, formal-analysis, and production-workflow persistence boundaries.
