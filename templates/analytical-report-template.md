@@ -3,6 +3,9 @@
 ## Opportunity and teaming analysis
 {{opportunity_id}} | {{version}} | {{date}} | {{review_status}}
 {{document_control}}
+Company profile version: {{company_profile_version}} | Brand profile version: {{brand_profile_version}}
+Relationship intelligence synchronization: {{relationship_intelligence_sync_status}}
+Unresolved blockers: {{unresolved_blockers}}
 
 {{page_break}}
 ## Linked table of contents
