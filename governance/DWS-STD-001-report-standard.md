@@ -2,7 +2,7 @@
 Owner authorized; Factoria governed.
 
 ## Release v1.3 — 2026-11-30
-This release makes the relationship-intelligence completion gate operational. Formal landscape analysis requires a separate native Appendix A artifact in the opportunity packet and a verified upsert to the private central DWS Relationship Intelligence Register. The current analytical report remains unchanged unless a separately authorized report revision is requested.
+This release makes the relationship-intelligence completion gate operational. Formal landscape analysis requires a separate native Appendix A artifact in the opportunity packet and a verified upsert to the private central DWS Relationship Intelligence Register. The current analytical report may be revised only through an authorized, revision-guarded write. Gate 1 was completed on 2026-11-30 with Appendix A link persistence and readback of the report, manifest, and section-link registry.
 
 Every formal opportunity report must be a native Google Doc with company branding, document control, linked contents, native headings, evidence, decision and pursuit posture. Use the stable section catalog; preserve anchors during revisions and regenerate the link registry if anchors change. Include independently addressable prime dossiers where applicable. Distinguish verified facts, assumptions and unresolved gates. Store report and registry in the opportunity packet; verify tracking record writeback. Never mark complete with failed persistence. Company brand profile is separate; exact branding deferred to phase 2. Website changes, ingestion and external outreach are outside this authorization.
 
