@@ -1,0 +1,85 @@
+{
+  "mode": "synthetic",
+  "tests": [
+    {
+      "name": "verified zero",
+      "expected": "COMPLETE",
+      "actual": "COMPLETE",
+      "pass": true
+    },
+    {
+      "name": "omitted source",
+      "expected": "DWS-D001",
+      "actual": "DWS-D001",
+      "pass": true
+    },
+    {
+      "name": "auth denied",
+      "expected": "DWS-D003",
+      "actual": "DWS-D003,DWS-D006",
+      "pass": true
+    },
+    {
+      "name": "missing evidence",
+      "expected": "DWS-D009",
+      "actual": "DWS-D009",
+      "pass": true
+    },
+    {
+      "name": "count mismatch",
+      "expected": "DWS-D013",
+      "actual": "DWS-D013",
+      "pass": true
+    },
+    {
+      "name": "wrong window",
+      "expected": "DWS-D005",
+      "actual": "DWS-D005",
+      "pass": true
+    },
+    {
+      "name": "missing URL",
+      "expected": "DWS-D012",
+      "actual": "DWS-D012",
+      "pass": true
+    },
+    {
+      "name": "index failure",
+      "expected": "DWS-D010",
+      "actual": "DWS-D010",
+      "pass": true
+    },
+    {
+      "name": "site failure",
+      "expected": "DWS-D011",
+      "actual": "DWS-D011",
+      "pass": true
+    },
+    {
+      "name": "stable ID reuse",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "name": "undocumented filters",
+      "expected": "DWS-D007",
+      "actual": "DWS-D007",
+      "pass": true
+    },
+    {
+      "name": "unreviewed results",
+      "expected": "DWS-D006",
+      "actual": "DWS-D006",
+      "pass": true
+    }
+  ],
+  "release": "HOLD",
+  "untested": [
+    "live endpoint filters",
+    "private log readback",
+    "email",
+    "skill synchronization",
+    "site integration"
+  ]
+}
