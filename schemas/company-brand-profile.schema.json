@@ -1,60 +1,129 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/milanthron/decision-workspace/blob/main/schemas/company-brand-profile.schema.json",
+  "title": "Reusable Company Brand Profile",
+  "description": "Public schema for a private, versioned company brand profile. Private contact, asset, and workspace values must not be published to GitHub.",
   "type": "object",
+  "additionalProperties": false,
+  "required": ["brand_profile_id", "company_id", "version", "status", "display_name", "governed_defaults", "revision_history"],
   "properties": {
-    "company_id": {
-      "type": "string",
-      "minLength": 1
+    "$schema": {"type": "string", "format": "uri-reference"},
+    "brand_profile_id": {"type": "string", "minLength": 1},
+    "company_id": {"type": "string", "minLength": 1},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "status": {"enum": ["draft", "approved", "superseded", "blocked"]},
+    "effective_date": {"type": "string", "format": "date"},
+    "legal_name": {"type": "string", "minLength": 1},
+    "display_name": {"type": "string", "minLength": 1},
+    "brand_name": {"type": "string", "minLength": 1},
+    "abbreviation": {"type": "string", "minLength": 1},
+    "identity_source": {"$ref": "#/$defs/sourceReferences"},
+    "logos": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required", "approved_variants", "asset_provenance"],
+      "properties": {
+        "required": {"type": "boolean"},
+        "approved_variants": {"type": "array", "items": {"$ref": "#/$defs/asset"}},
+        "asset_provenance": {"type": "array", "items": {"$ref": "#/$defs/provenance"}}
+      }
     },
-    "version": {
-      "type": "string",
-      "minLength": 1
+    "colors": {"$ref": "#/$defs/colors"},
+    "typography": {"$ref": "#/$defs/typography"},
+    "heading_hierarchy": {"type": "object", "additionalProperties": {"type": "string", "minLength": 1}},
+    "tables": {"type": "object", "additionalProperties": true},
+    "links": {"type": "object", "additionalProperties": true},
+    "headers_footers": {"type": "object", "additionalProperties": true},
+    "title_page": {"type": "object", "additionalProperties": true},
+    "contact_information": {"$ref": "#/$defs/contactInformation"},
+    "approved_website_references": {"type": "array", "items": {"type": "string", "format": "uri"}},
+    "document_variants": {"type": "object", "additionalProperties": true},
+    "accessibility": {"type": "object", "additionalProperties": true},
+    "governed_defaults": {"type": "object", "additionalProperties": true},
+    "capability_profile_ref": {"type": "string", "minLength": 1},
+    "report_standard_ref": {"type": "string", "minLength": 1},
+    "revision_history": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/revision"}},
+    "governance": {"type": "object", "additionalProperties": true}
+  },
+  "$defs": {
+    "sourceReferences": {"type": "object", "additionalProperties": {"type": "string", "format": "uri"}},
+    "asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["variant", "status"],
+      "properties": {
+        "variant": {"type": "string", "minLength": 1},
+        "status": {"enum": ["approved", "draft", "unavailable", "not_provided"]},
+        "uri": {"type": "string", "format": "uri"},
+        "alt_text": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[A-Fa-f0-9]{64}$"}
+      }
     },
-    "company_name": {
-      "type": "string",
-      "minLength": 1
-    },
-    "website": {
-      "type": "string",
-      "format": "uri"
-    },
-    "logo_url": {
-      "type": "string",
-      "format": "uri"
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["asset_or_reference", "source", "ownership", "verification_status"],
+      "properties": {
+        "asset_or_reference": {"type": "string", "minLength": 1},
+        "source": {"type": "string", "minLength": 1},
+        "ownership": {"type": "string", "minLength": 1},
+        "verification_status": {"enum": ["verified", "owner_supplied", "unverified", "not_applicable"]}
+      }
     },
     "colors": {
       "type": "object",
-      "additionalProperties": {
-        "type": "string",
-        "pattern": "^#[0-9A-Fa-f]{6}$"
+      "additionalProperties": false,
+      "required": ["primary", "secondary", "accent", "neutral"],
+      "properties": {
+        "primary": {"$ref": "#/$defs/colorMap"},
+        "secondary": {"$ref": "#/$defs/colorMap"},
+        "accent": {"$ref": "#/$defs/colorMap"},
+        "neutral": {"$ref": "#/$defs/colorMap"}
       }
     },
+    "colorMap": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^#[0-9A-Fa-f]{6}$"}},
     "typography": {
       "type": "object",
-      "additionalProperties": {
-        "type": "string",
-        "minLength": 1
+      "additionalProperties": false,
+      "required": ["display_primary", "body_secondary", "labels_identifiers_document_control", "font_loading"],
+      "properties": {
+        "display_primary": {"$ref": "#/$defs/fontRole"},
+        "body_secondary": {"$ref": "#/$defs/fontRole"},
+        "labels_identifiers_document_control": {"$ref": "#/$defs/fontRole"},
+        "font_loading": {"type": "object", "additionalProperties": true}
       }
     },
-    "header": {
-      "type": "string",
-      "minLength": 1
+    "fontRole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "fallback"],
+      "properties": {
+        "family": {"type": "string", "minLength": 1},
+        "fallback": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
     },
-    "footer": {
-      "type": "string",
-      "minLength": 1
+    "contactInformation": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "public_email": {"type": "string", "format": "email"},
+        "direct_email": {"type": "string", "format": "email"},
+        "website": {"type": "string", "format": "uri"},
+        "meeting_scheduling": {"type": "string", "format": "uri"},
+        "location": {"type": "string", "minLength": 1},
+        "verification_status": {"enum": ["verified", "owner-supplied", "unverified"]}
+      }
     },
-    "approval_status": {
-      "enum": [
-        "draft",
-        "approved"
-      ]
+    "revision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "date", "change", "approval_status"],
+      "properties": {
+        "version": {"type": "string", "minLength": 1},
+        "date": {"type": "string", "format": "date"},
+        "change": {"type": "string", "minLength": 1},
+        "approval_status": {"enum": ["draft", "approved", "rejected", "superseded"]}
+      }
     }
-  },
-  "required": [
-    "company_id",
-    "version",
-    "company_name",
-    "approval_status"
-  ]
+  }
 }
