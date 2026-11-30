@@ -8,3 +8,5 @@
 - [ ] Unresolved gates visible; no unsupported claims
 - [ ] Owner review and approval recorded
 Do not advance when required checks fail. Phase 1 may defer branding only as an explicit phase 2 dependency.
+
+- [ ] Internal header/footer use verified brand colors, distinct useful metadata and descriptive clickable links; no visible raw URLs.
