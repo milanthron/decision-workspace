@@ -1,10 +1,10 @@
-# DWS Workflow Update — 2026-11-28
+# DWS Workflow Update — 2026-11-30
 
 This change set applies the approved Decision Workspace workflow rules to the repository's core analyzer and triage add-ons.
 
 ## Changes
 
-- Initial discovery is limited to notices originally published within the previous 30 calendar days.
+- Recurring daily discovery searches only since the previous weekday, with a maximum three-calendar-day lookback. Initial or on-demand discovery remains recent-first and must not become a broad historical scan without authorization.
 - First pass is link-first and metadata-first; no document downloads or Drive writes.
 - Full analysis follows owner selection and attachment of relevant material.
 - Recent vendor and partner landscape research defaults to a 12-month lookback.
@@ -73,11 +73,38 @@ The site uses browser Back and Forward navigation as the primary history control
 
 ## Workflow guide and future updates
 
-The Workflows & Intakes page now reflects the seven-step DWS sequence: find or receive candidates; capture basic details; deduplicate and verify; triage against the profile; review only needed packet material; evaluate and recommend a path; and record the result. It also explains supported intake types, selective review boundaries, and the distinction between the canonical profile and the read-only Site.
+The Workflows & Intakes page now reflects the approved thirteen-step DWS sequence: discover or receive; capture metadata; deduplicate and verify; align and triage; stage the packet; review only needed documents; perform detailed evaluation; research primes and relationship intelligence; recommend decision and posture; generate the report; persist relationship intelligence; update tracking and history under the selected mode; and route to owner review and approval. Quick analysis and report-only execution do not modify persistent history unless authorized. It also explains supported intake types, selective review boundaries, and the distinction between the canonical profile and the read-only Site.
 
 The page includes a human-readable color legend: blue for inputs, metadata, source material, evidence, or analysis; gold for verification, screening, triage, or attention; green for human-approved or usable review stages; and red for decisions, risks, exclusions, or control boundaries. Color is always paired with a text label.
 
 The site now includes a first visual workflow map. Detailed linked maps for individual stages remain future work.
+
+## Approved end-to-end opportunity workflow
+
+The production workflow is governed as a thirteen-step sequence:
+
+1. Discover or receive the opportunity through the governed source catalog.
+2. Capture minimum metadata.
+3. Deduplicate and verify against the authoritative source.
+4. Align to the active company profile and perform initial triage.
+5. Stage the production opportunity and packet links when authorized.
+6. Review only the solicitation documents necessary for the pursuit decision.
+7. Perform detailed analytical evaluation.
+8. Research prime contractors and relationship intelligence, prioritizing verified mentor-protégé paths.
+9. Recommend a decision and pursuit posture, with SUB/PARTNER as the default.
+10. Generate the applicable analytical report and supporting artifacts.
+11. Persist Appendix A and private relationship intelligence.
+12. Update opportunity tracking and compact history only under the selected mode and authorization.
+13. Route the result to owner review and approval.
+
+Execution boundaries:
+
+- Quick analysis/comparison provides decision guidance and does not change persistent history unless explicitly authorized.
+- Report-only execution generates the report without changing opportunity history unless explicitly authorized.
+- Formal analysis performs the applicable report, relationship-intelligence, and authorized history gates.
+- Production workflow uses the governed source catalog, production Drive/index structure, targeted packet review, and owner-review gate.
+- Secondary sources remain discovery leads; official sources control verification.
+- Do not create registrations, send outreach, submit bids, or write CRM records without a separate approved handoff.
 
 ## Current site additions
 
