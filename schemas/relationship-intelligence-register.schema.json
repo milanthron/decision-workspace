@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/milanthron/decision-workspace/blob/main/schemas/relationship-intelligence-register.schema.json",
+  "title": "DWS Relationship Intelligence Register",
+  "type": "object",
+  "required": ["register_version", "privacy", "records"],
+  "properties": {
+    "register_version": {"type": "string"},
+    "privacy": {"const": "PRIVATE_DWS_PRODUCTION_RECORD"},
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["record_id", "identity", "observations", "opportunity_dispositions", "next_actions"],
+        "properties": {
+          "record_id": {"type": "string"},
+          "identity": {
+            "type": "object",
+            "required": ["legal_or_display_name", "identity_confidence", "merge_status"],
+            "properties": {
+              "legal_or_display_name": {"type": "string"},
+              "domain": {"type": ["string", "null"]},
+              "authoritative_identifier": {"type": ["string", "null"]},
+              "identity_confidence": {"enum": ["HIGH", "MEDIUM", "LOW", "UNKNOWN"]},
+              "merge_status": {"enum": ["CONFIRMED", "REVIEW_REQUIRED", "NOT_MERGED"]}
+            }
+          },
+          "observations": {"type": "array", "items": {"type": "object"}},
+          "opportunity_dispositions": {"type": "array", "items": {"type": "object"}},
+          "contacts": {"type": "array", "items": {"type": "object"}},
+          "next_actions": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    }
+  }
+}
