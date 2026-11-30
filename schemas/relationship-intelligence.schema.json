@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/milanthron/decision-workspace/blob/main/schemas/relationship-intelligence.schema.json",
+  "title": "DWS Relationship Intelligence Register",
+  "type": "object",
+  "required": ["register_version", "privacy_classification", "companies"],
+  "properties": {
+    "register_version": {"type": "string", "minLength": 1},
+    "privacy_classification": {"const": "PRIVATE_DWS_PRODUCTION_RECORD"},
+    "last_updated": {"type": "string", "format": "date-time"},
+    "companies": {"type": "array", "items": {"$ref": "#/$defs/company"}}
+  },
+  "$defs": {
+    "link": {"type": "object", "required": ["label", "url"], "properties": {"label": {"type": "string", "minLength": 1}, "url": {"type": "string", "format": "uri"}, "source": {"type": "string"}, "verified_at": {"type": "string", "format": "date-time"}}},
+    "observation": {"type": "object", "required": ["observed_at", "opportunity_id", "finding"], "properties": {"observed_at": {"type": "string", "format": "date-time"}, "opportunity_id": {"type": "string", "minLength": 1}, "agency": {"type": "string"}, "source": {"type": "string"}, "finding": {"type": "string", "minLength": 1}, "evidence": {"type": "array", "items": {"$ref": "#/$defs/link"}}, "assessment": {"type": "string"}, "disposition": {"type": "string"}}},
+    "restriction": {"type": "object", "required": ["type", "scope", "status"], "properties": {"type": {"type": "string"}, "scope": {"type": "string"}, "evidence": {"type": "array", "items": {"$ref": "#/$defs/link"}}, "review_date": {"type": "string", "format": "date"}, "status": {"enum": ["OPEN", "RESOLVED", "REVIEW_REQUIRED"]}, "resolution": {"type": "string"}}},
+    "company": {
+      "type": "object",
+      "required": ["company_id", "legal_name", "identity_verification_status", "discovery_history", "relationship_intelligence", "restrictions"],
+      "properties": {
+        "company_id": {"type": "string", "pattern": "^RI-[A-Z0-9-]+$"},
+        "legal_name": {"type": "string", "minLength": 1},
+        "trading_names": {"type": "array", "items": {"type": "string"}},
+        "aliases": {"type": "array", "items": {"type": "string"}},
+        "website": {"$ref": "#/$defs/link"},
+        "verified_domain": {"type": "string"},
+        "headquarters": {"type": "string"},
+        "operating_locations": {"type": "array", "items": {"type": "string"}},
+        "industry_classifications": {"type": "array", "items": {"type": "string"}},
+        "capability_classifications": {"type": "array", "items": {"type": "string"}},
+        "identity_verification_status": {"enum": ["VERIFIED", "PARTIALLY_VERIFIED", "REVIEW_REQUIRED", "UNVERIFIED"]},
+        "discovery_history": {
+          "type": "object",
+          "required": ["first_identified_date", "most_recent_discovery_date"],
+          "properties": {
+            "first_identified_date": {"type": "string", "format": "date"},
+            "most_recent_discovery_date": {"type": "string", "format": "date"},
+            "last_researched_date": {"type": "string", "format": "date"},
+            "originating_opportunities": {"type": "array", "items": {"type": "string"}},
+            "related_agencies": {"type": "array", "items": {"type": "string"}},
+            "relevant_awards": {"type": "array", "items": {"type": "string"}},
+            "supporting_evidence": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+            "observations": {"type": "array", "items": {"$ref": "#/$defs/observation"}}
+          }
+        },
+        "relationship_intelligence": {
+          "type": "object",
+          "properties": {
+            "relationship_types": {"type": "array", "items": {"enum": ["PRIME", "SUBCONTRACTOR", "TEAMING_PARTNER", "SUPPLIER", "REFERRAL_PARTNER", "ADJACENT_ECOSYSTEM", "HISTORICAL_AWARDEE", "FURTHER_RESEARCH"]}},
+            "complementary_capabilities": {"type": "array", "items": {"type": "string"}},
+            "company_offerings": {"type": "array", "items": {"type": "string"}},
+            "strategic_relationship_potential": {"type": "string"},
+            "opportunity_assessments": {"type": "array", "items": {"type": "object", "required": ["opportunity_id", "disposition"], "properties": {"opportunity_id": {"type": "string"}, "disposition": {"type": "string"}, "reason": {"type": "string"}, "evidence": {"type": "array", "items": {"$ref": "#/$defs/link"}}, "next_action": {"type": "string"}}}}
+          }
+        },
+        "contacts_and_social_intelligence": {
+          "type": "object",
+          "properties": {
+            "business_contacts": {"type": "array", "items": {"$ref": "#/$defs/contact"}},
+            "procurement_contacts": {"type": "array", "items": {"$ref": "#/$defs/contact"}},
+            "capture_contacts": {"type": "array", "items": {"$ref": "#/$defs/contact"}},
+            "executives": {"type": "array", "items": {"$ref": "#/$defs/contact"}},
+            "linkedin_company_pages": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+            "public_social_channels": {"type": "array", "items": {"$ref": "#/$defs/link"}}
+          }
+        },
+        "supplier_and_partner_development": {
+          "type": "object",
+          "properties": {
+            "supplier_registration_status": {"type": "string"},
+            "onboarding_links": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+            "registration_requirements": {"type": "array", "items": {"type": "string"}},
+            "approved_vendor_lists": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+            "mentor_protege_programs": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+            "eligibility_requirements": {"type": "array", "items": {"type": "string"}},
+            "existing_relationship_status": {"type": "string"},
+            "recommended_next_actions": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "restrictions": {"type": "array", "items": {"$ref": "#/$defs/restriction"}}
+      }
+    },
+    "contact": {
+      "type": "object",
+      "required": ["name", "verification_status"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "role": {"type": "string"},
+        "email": {"type": "string", "format": "email"},
+        "phone": {"type": "string"},
+        "profiles": {"type": "array", "items": {"$ref": "#/$defs/link"}},
+        "verification_status": {"enum": ["VERIFIED", "PARTIALLY_VERIFIED", "REVIEW_REQUIRED", "UNVERIFIED"]}
+      }
+    }
+  }
+}
