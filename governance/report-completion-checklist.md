@@ -13,4 +13,5 @@ Do not advance when required checks fail. Phase 1 may defer branding only as an 
 
 - [ ] Appendix A contains all identified candidates, including holds and exclusions, with evidence and opportunity-specific disposition; link from report and contents verified.
 - [ ] Private relationship register upsert and discovery history verified; unresolved identities and failed writes flagged; no unauthorized CRM or outreach.
+- [x] Repeat-discovery deduplication test passed: existing identity reused, second observation appended, record count unchanged, zero duplicates.
 - [ ] Appendix A and private-register links are recorded in the production manifest and section-link registry; report, manifest, registry, and private artifacts are read back successfully.
