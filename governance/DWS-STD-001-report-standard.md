@@ -1,0 +1,19 @@
+# DWS-STD-001 — Analytical report standard v1.0
+Owner authorized; Factoria governed.
+
+Every formal opportunity report must be a native Google Doc with company branding, document control, linked contents, native headings, evidence, decision and pursuit posture. Use the stable section catalog; preserve anchors during revisions and regenerate the link registry if anchors change. Include independently addressable prime dossiers where applicable. Distinguish verified facts, assumptions and unresolved gates. Store report and registry in the opportunity packet; verify tracking record writeback. Never mark complete with failed persistence. Company brand profile is separate; exact branding deferred to phase 2. Website changes, ingestion and external outreach are outside this authorization.
+
+Required sections:
+- DWS-S01: Executive Summary
+- DWS-S02: Opportunity Overview
+- DWS-S03: Company Capability Alignment
+- DWS-S04: Qualification and Compliance
+- DWS-S05: Risk and Organizational Conflicts
+- DWS-S06: Prime Contractor Landscape
+- DWS-S07: Capture and Contact Intelligence
+- DWS-S08: Recommended Work Packages
+- DWS-S09: Commercial Considerations
+- DWS-S10: Teaming Readiness
+- DWS-S11: Outreach Drafts
+- DWS-S12: Decision and Next Actions
+- DWS-S13: Evidence and Source Register
