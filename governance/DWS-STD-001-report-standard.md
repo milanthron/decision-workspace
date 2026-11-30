@@ -4,9 +4,9 @@ Owner authorized; Factoria governed.
 ## Release v1.3 — 2026-11-30
 This release makes the relationship-intelligence completion gate operational. Formal landscape analysis requires a separate native Appendix A artifact in the opportunity packet and a verified upsert to the private central DWS Relationship Intelligence Register. The current analytical report may be revised only through an authorized, revision-guarded write. Gate 1 was completed on 2026-11-30 with Appendix A link persistence and readback of the report, manifest, and section-link registry.
 
-Every formal opportunity report must be a native Google Doc with company branding, document control, linked contents, native headings, evidence, decision and pursuit posture. Use the stable section catalog; preserve anchors during revisions and regenerate the link registry if anchors change. Include independently addressable prime dossiers where applicable. Distinguish verified facts, assumptions and unresolved gates. Store report and registry in the opportunity packet; verify tracking record writeback. Never mark complete with failed persistence. Company brand profile is separate; exact branding deferred to phase 2. Website changes, ingestion and external outreach are outside this authorization.
+Every formal opportunity report must be a native Google Doc with company branding, document control, linked contents, native headings, evidence, decision and pursuit posture. Use the stable section catalog; preserve anchors during revisions and regenerate the link registry if anchors change. Include independently addressable prime dossiers, tailored capability briefs, or other registered subsections where applicable. Distinguish verified facts, source-reported information, analytical judgments, assumptions, unverified information, qualification gaps, restrictions/conflicts, and recommended actions. Store report and registry in the opportunity packet; verify tracking record writeback. Never mark complete with failed persistence. Website changes, ingestion and external outreach are outside this authorization.
 
-Required sections:
+## Required analytical sections
 - DWS-S01: Executive Summary
 - DWS-S02: Opportunity Overview
 - DWS-S03: Company Capability Alignment
@@ -20,9 +20,35 @@ Required sections:
 - DWS-S11: Outreach Drafts
 - DWS-S12: Decision and Next Actions
 - DWS-S13: Evidence and Source Register
+- DWS-APP-A: Appendix A — Extended Contractor and Partner Landscape
 
-## Internal report presentation (v1.1)
-Use verified company brand colors in headers, footers and section headings. A comprehensive brand profile, logo and elaborate cover are not prerequisites for internal reports. Use a white body background and readable typography. Header identifies company, DWS, opportunity ID/title and agency. Footer provides distinct useful references: official solicitation, packet, verified procurement contact, version, revision date, internal-use designation and page number where supported. Do not repeat header information in footer. All visible hyperlinks use descriptive clickable labels, including contents, evidence and contact links; no displayed raw URLs. Display verified phone numbers when useful. Retain full URLs in machine-readable registries. Do not invent branding or contact data; disclose unsupported formatting and verification gaps.
+The catalog may register additional stable subsections for individual prime dossiers, tailored capability briefs, and other applicable analytical components. Preserve stable identifiers and native document heading anchors.
 
-## Relationship intelligence (v1.3)
-Apply [relationship intelligence standard](relationship-intelligence-standard.md). Every formal landscape analysis produces a linked Appendix A and verified private central register upsert, including NO-GO and non-priority candidates. Preserve opportunity-specific dispositions and evidence; no automatic CRM qualification or outreach.
+## Analytical quality and evidence
+Reports must distinguish the evidence classes above in prose, tables, or labels. Do not present an identified company as a confirmed bidder or qualified prime without supporting evidence. Distinguish corporate past performance from key-personnel experience. Use tables when they improve capability alignment, qualification, risk, commercial, or teaming analysis. Provide actionable recommendations, not merely solicitation summaries. Identify restrictions, conflicts, gaps, and assumptions next to the affected conclusion.
+
+## Approved document structure
+- Dedicated title page.
+- Separate, compact, linked table of contents.
+- Page break before the table of contents.
+- Page break after the table of contents.
+- Continuous analytical content thereafter; no mandatory page breaks between sections.
+- Headings kept with associated content.
+- Compact, readable layout.
+- Appendix A is a separate native Google Doc in the opportunity packet, linked from the report and table of contents.
+
+## Typography, spacing, links, and document control
+Use single line spacing within paragraphs and table cells, approximately one additional line between paragraphs, compact bullets, and clear distinction between primary headings, secondary headings, internal analytical subheadings, and body text. Avoid unnecessary whitespace. Do not use running header/footer background fills. Use descriptive clickable hyperlinks; retain full URLs only in machine-readable artifacts. Running headers and footers must contain useful, nonduplicative company/opportunity/document-control metadata. Use automatic page numbering where supported; disclose an environment limitation rather than inventing page numbers.
+
+## Current Cintman reference design
+- Primary Navy: #16242C.
+- Ivory: #F7F4EF.
+- Blue: #4C7491.
+- Terracotta: #B06E4F.
+- Soft Terracotta: #C99477.
+- Gray: #AEB6BB.
+
+Use Navy for primary headings and body text, Blue for secondary headings and links, and Terracotta for section identifiers and internal analytical subheadings. The current reference report uses bold, 13-point Hanken Grotesk for internal analytical subheadings. These values are the current reference design; the canonical company brand profile established in Phase 2 governs future revisions and may supersede them. Do not invent unsupported logo, contact, or branding data.
+
+## Appendix A and relationship intelligence
+Apply [relationship intelligence standard](relationship-intelligence-standard.md). Every applicable formal landscape analysis retains all identified recommended and non-recommended primes, potential subcontractors, teaming partners, suppliers, adjacent ecosystem companies, historical award recipients, holds, immediate exclusions, and companies warranting further relationship research. This includes useful relationship intelligence from a NO-GO opportunity. For each company, capture identity and website, discovery source, relevant opportunity, evidence and verification status, current disposition and reason, relationship types, broader relationship potential, relevant capabilities, restrictions/conflicts, and recommended research or relationship-development actions. Preserve opportunity-specific dispositions and evidence; no automatic CRM qualification or outreach.
