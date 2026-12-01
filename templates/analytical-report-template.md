@@ -54,6 +54,16 @@ Unresolved blockers: {{unresolved_blockers}}
 # DWS-S12 | Decision and Next Actions
 {{DWS-S12_content}}
 
+## Workflow stage completion and continuation
+Current workflow state: {{workflow_state}}
+Verified completed actions: {{completed_actions}}
+Analytical deliverables: {{deliverable_links}}
+Production index / website / GitHub synchronization: {{production_sync_status}}
+Outstanding blockers: {{unresolved_blockers}}
+Recommended next governed action: {{next_action}}
+Copy-ready continuation prompt (nonterminal stages only): {{continuation_prompt_starting_with_at_dw_and_space}}
+Final disposition (terminal stages only): {{final_disposition}}
+
 # DWS-S13 | Evidence and Source Register
 {{DWS-S13_content}}
 {{evidence_taxonomy_and_source_register}}
