@@ -32,6 +32,12 @@ Do not advance when required checks fail. Phase 2 canonical brand-profile govern
 ## Formal report timing gate (v1.4 clarification)\n- [ ] Working analysis Doc is created or updated during each applicable intermediate stage and is not mislabeled as the final formal report.\n- [ ] Final formal-report trigger is either full authorized analysis completion or an owner decision to stop pursuing.\n- [ ] At the trigger, final report is created/revised in the required format; early stop reports label the actual scope, unreviewed materials, assumptions, and gaps. Existing final report is revised rather than duplicated.\n- [ ] Mode-specific opportunity-history restrictions remain enforced; report creation alone does not authorize history mutation.\n\n## Mandatory interactive stage gate (v1.4)
 - [ ] Current workflow state, verified completed actions, outstanding blockers and next governed action stated.
 - [ ] Applicable formal analytical Google Doc created or revised in the packet, linked and read back; no chat-only completion.
-- [ ] Authorized production index and DWS website updates verified; applicable GitHub synchronization follows website writeback; failures disclosed.
+- [ ] Authorized production document/index updates verified. Initial website card/link established during intake; no recurring card update/readback gate after intake unless owner requests a change or essential card correction is needed. GitHub synchronization is independent of routine card updates; required write failures disclosed.
 - [ ] Nonterminal stage ends with standalone copy-ready `@dw ` prompt (space required), opportunity ID, context, posture, guardrails, deliverables, verification and recursive continuation instruction.
 - [ ] Blocked stages provide remediation prompt; terminal stages confirm disposition without inventing another stage; existing approvals and execution-mode restrictions preserved.
+
+## Intake-card stability gate (v1.5 supersedes recurring website gate)
+- [ ] For a newly discovered opportunity, initial card and navigation links verified once as applicable.
+- [ ] For an existing card, no stage-by-stage website mutation or readback required; analysis lives in Google Drive documents and authoritative index.
+- [ ] Existing card changed only with explicit owner request or necessary identity/essential-link correction, with readback and deduplication checks for that change.
+- [ ] Lack of website write access does not block evaluation stage completion after initial card creation when no card modification is needed.
