@@ -1,31 +1,22 @@
-# DWS website opportunity synchronization contract — implementation specification v0.1
-Status: PROPOSED / NOT DEPLOYED. Issue: https://github.com/milanthron/decision-workspace/issues/1
+# DWS website opportunity synchronization contract — v0.2 (intake-only)
+Status: GOVERNED BEHAVIOR; deployed interface remains unverified. Supersedes v0.1 recurring-upsert assumptions.
 
-## Identity and authority
-- Canonical identity: exact immutable production Record ID, scoped to the authoritative opportunity index. Do not use solicitation number or display title alone as a key.
-- The Federal Opportunity Index is the authoritative production record; the website is a downstream projection, not the source of truth.
-- The website service must expose authenticated get-by-Record-ID and idempotent upsert-by-Record-ID to both interactive DW and scheduled DWS Research service identities. Least privilege, audit logging and secret management belong in deployment, not prompts or this public repository.
-- The service must return the stable ID, revision/version, operation outcome (created/updated/unchanged), and readback timestamp. A missing card must not silently create a new one when the requested operation is update-only.
-- Preserve source links and private-document access controls; do not publish private relationship-register data or confidential contents on a public card.
+## Responsibility boundary
+The website opportunity card is an intake/navigation entry, not the live analytical record. Create it once during authorized discovery/intake using a stable Record ID and links to the source, packet and document locations. The authoritative index, evaluation document, Appendix A and private relationship register own evolving analysis, status and evidence. Existing cards must not be routinely updated or read back during evaluation stages or scheduled research cycles.
 
-## Safe execution
-1. Read authoritative index row and verify uniqueness of its active Record ID; if multiple active rows, stop for reconciliation.
-2. Read existing website card by stable Record ID. For an existing record, use update-only with revision guard; for an absent record, use create-if-absent only when explicitly authorized by workflow.
-3. Upsert only approved fields: identity, source and packet links with appropriate access controls, current workflow stage, disposition, next action, evidence/report links and blocker summary. Never convert an unknown to verified.
-4. Read back by Record ID, compare every required field, and verify only one matching card exists. On conflict, refetch and reconcile; do not blindly retry a create.
-5. Persist sync outcome and timestamp to the authorized tracking record. Do not advance completion gates on failed website write/readback.
-6. Repeated execution with identical source revision must be a no-op, and a repeated update must never create a duplicate card.
+## When website writes are allowed
+1. Authorized creation of a missing initial card during intake.
+2. Explicit owner request to modify a card.
+3. Necessary correction to card identity or essential access links.
+For cases 2–3, use authenticated update-only by stable Record ID, verify readback and no duplicates. Do not silently create a replacement. For case 1, verify absence by Record ID before creation and read back after creation.
 
-## Archive/deduplication governance
-- Retain historical discovery observations, original source and dates; one canonical active row per Record ID.
-- An archive alias such as ARCHIVE-DISCOVERY-<record-id> is a provisional local convention, NOT established as an authoritative standard. Verify with the actual DWS production identity schema before normalizing or migrating archived rows.
-- Record original stable ID in audit metadata; do not overwrite a canonical row or delete historical evidence.
+## Stage completion
+After initial card creation is verified, website write access is NOT a mandatory evaluation-stage gate unless a card modification is authorized/required above. Do not block ARGOS Prime Landscape closure solely because an existing card cannot be updated. Document and index writes, report timing, relationship history, and any independent governance/deduplication requirements remain mandatory. GitHub synchronization does not wait on website updates.
 
-## Verification matrix
-- Interactive identity: authenticated read, update-only, readback, repeat update, zero duplicates.
-- Scheduled identity: same checks with its own permissions, without creating a second fixture.
-- Failure tests: 401/403, timeout, stale revision, duplicate active index row, duplicate site card, missing card, partial write.
-- Reconciliation: website fields match index, report and appendix references; private register remains private.
-- Evidence: deployment environment/version, execution identity class (not tokens), test IDs, before/after revision, readback results, timestamps and owner of unresolved blockers.
+## Deduplication
+Preserve one canonical active Record ID and historical discovery evidence. The ARCHIVE-DISCOVERY- prefix is a provisional convention, not an independently verified production identity schema; do not rewrite archived records without schema verification.
 
-This document is an implementation contract, not evidence that the DWS Site is deployed or accessible.
+## Deployment acceptance, when intake/card edits are in scope
+Verify authenticated create-if-absent, get-by-Record-ID, update-only, stable identity, duplicate prevention and readback for interactive intake and scheduled discovery. Do not require these operations for analysis stages that leave an existing card unchanged. Never place private relationship intelligence or credentials in public GitHub.
+
+Related issue: https://github.com/milanthron/decision-workspace/issues/1 — re-scope from mandatory recurring website synchronization to intake creation and exceptional corrections.
