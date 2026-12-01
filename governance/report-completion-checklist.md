@@ -28,3 +28,10 @@
 - [x] Repeat-discovery deduplication test passed: existing identity reused, second observation appended, record count unchanged, zero duplicates
 - [ ] Appendix A and private-register links are recorded in the production manifest and section-link registry; report, manifest, registry, and private artifacts are read back successfully
 Do not advance when required checks fail. Phase 2 canonical brand-profile governance controls later brand revisions.
+
+## Mandatory interactive stage gate (v1.4)
+- [ ] Current workflow state, verified completed actions, outstanding blockers and next governed action stated.
+- [ ] Applicable formal analytical Google Doc created or revised in the packet, linked and read back; no chat-only completion.
+- [ ] Authorized production index and DWS website updates verified; applicable GitHub synchronization follows website writeback; failures disclosed.
+- [ ] Nonterminal stage ends with standalone copy-ready `@dw ` prompt (space required), opportunity ID, context, posture, guardrails, deliverables, verification and recursive continuation instruction.
+- [ ] Blocked stages provide remediation prompt; terminal stages confirm disposition without inventing another stage; existing approvals and execution-mode restrictions preserved.
