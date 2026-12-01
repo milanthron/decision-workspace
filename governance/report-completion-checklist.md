@@ -29,7 +29,7 @@
 - [ ] Appendix A and private-register links are recorded in the production manifest and section-link registry; report, manifest, registry, and private artifacts are read back successfully
 Do not advance when required checks fail. Phase 2 canonical brand-profile governance controls later brand revisions.
 
-## Mandatory interactive stage gate (v1.4)
+## Formal report timing gate (v1.4 clarification)\n- [ ] Working analysis Doc is created or updated during each applicable intermediate stage and is not mislabeled as the final formal report.\n- [ ] Final formal-report trigger is either full authorized analysis completion or an owner decision to stop pursuing.\n- [ ] At the trigger, final report is created/revised in the required format; early stop reports label the actual scope, unreviewed materials, assumptions, and gaps. Existing final report is revised rather than duplicated.\n- [ ] Mode-specific opportunity-history restrictions remain enforced; report creation alone does not authorize history mutation.\n\n## Mandatory interactive stage gate (v1.4)
 - [ ] Current workflow state, verified completed actions, outstanding blockers and next governed action stated.
 - [ ] Applicable formal analytical Google Doc created or revised in the packet, linked and read back; no chat-only completion.
 - [ ] Authorized production index and DWS website updates verified; applicable GitHub synchronization follows website writeback; failures disclosed.
