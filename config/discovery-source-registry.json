@@ -8,17 +8,17 @@
       "purpose": "solicitation",
       "required": true,
       "validation": "partial",
-      "authentication": "unknown",
-      "search_method": "pending validation",
+      "authentication": "API key required for API",
+      "search_method": "Documented opportunities v2 API with postedFrom, postedTo, limit, offset; or authorized browser search",
       "filters": [],
       "last_success": null,
       "limitations": [
-        "public landing reachable",
-        "contract search execution untested"
+        "API documentation verified; authenticated query untested"
       ],
       "frequency": "each discovery run",
       "requires_endpoint_expansion": false,
-      "access_checked": "2026-11-30"
+      "access_checked": "2026-12-01",
+      "api_url": "https://api.sam.gov/opportunities/v2/search"
     },
     {
       "id": "ESBD",
@@ -45,34 +45,33 @@
       "required": true,
       "validation": "partial",
       "authentication": "unknown",
-      "search_method": "pending validation",
+      "search_method": "Official Comptroller routing to ESBD and statewide contracts",
       "filters": [],
       "last_success": null,
       "limitations": [
-        "public landing reachable; ESBD and contract links visible",
-        "contract filters untested"
+        "Official routing verified; contract query untested"
       ],
       "frequency": "each discovery run",
       "requires_endpoint_expansion": false,
-      "access_checked": "2026-11-30"
+      "access_checked": "2026-12-01",
+      "routing_url": "https://comptroller.texas.gov/purchasing/contracts/bid-opportunities.php"
     },
     {
       "id": "DIR",
-      "url": "https://dir.texas.gov/",
+      "url": "https://dir.texas.gov/it-solutions-and-services/selling-through-dir/schedule-of-solicitation-opportunities",
       "purpose": "technology procurement",
       "required": true,
       "validation": "partial",
-      "authentication": "unknown",
-      "search_method": "pending validation",
+      "authentication": "none for schedule",
+      "search_method": "Read public solicitation schedule by phase; reconcile with ESBD; compare prior snapshot for updates",
       "filters": [],
       "last_success": null,
       "limitations": [
-        "public landing reachable; vendor and contract search visible",
-        "direct procurement endpoint and filters untested"
+        "Schedule records retrieved; rolling-window change detection and complete counts untested"
       ],
       "frequency": "each discovery run",
       "requires_endpoint_expansion": false,
-      "access_checked": "2026-11-30"
+      "access_checked": "2026-12-01"
     },
     {
       "id": "SUBNET",
@@ -97,14 +96,17 @@
       "url": "https://www.sba.gov/federal-contracting/contracting-assistance-programs/subcontracting-assistance",
       "purpose": "prime intelligence",
       "required": true,
-      "validation": "pending",
+      "validation": "partial",
       "authentication": "unknown",
       "search_method": "pending validation",
       "filters": [],
       "last_success": null,
-      "limitations": [],
+      "limitations": [
+        "Direct retrieval unsuccessful; coverage unverified"
+      ],
       "frequency": "each discovery run",
-      "requires_endpoint_expansion": false
+      "requires_endpoint_expansion": false,
+      "access_checked": "2026-12-01"
     },
     {
       "id": "AWARDS",
@@ -126,21 +128,20 @@
     },
     {
       "id": "FORECAST",
-      "url": "https://acquisitiongateway.gov/",
+      "url": "https://acquisitiongateway.gov/forecast",
       "purpose": "forecast",
       "required": true,
       "validation": "partial",
       "authentication": "unknown",
-      "search_method": "pending validation",
+      "search_method": "JavaScript-capable browser required",
       "filters": [],
       "last_success": null,
       "limitations": [
-        "JavaScript required",
-        "browser-capable execution needed"
+        "Direct retrieval returned JavaScript requirement; search untested"
       ],
       "frequency": "each discovery run",
       "requires_endpoint_expansion": false,
-      "access_checked": "2026-11-30"
+      "access_checked": "2026-12-01"
     },
     {
       "id": "AGENCY",
