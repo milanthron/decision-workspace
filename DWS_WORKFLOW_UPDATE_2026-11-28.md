@@ -142,3 +142,8 @@ The workflow map now places touchpoints inside each stage box and uses represent
 The Opportunity Workflow Map is now a separate item under Help & Information in the DWS navigation. Workflows & Intakes remains the explanatory workflow guide, while the separate map view presents the visual stage boxes, approval gates, and in-box application badges.
 
 The map follows the governed production pattern: each stage is a distinct box; touchpoints remain inside the related box; approval gates are visually distinct; representative application markers are paired with text labels; and color is supported by a legend rather than used alone.
+
+
+## Universal opportunity-detail completion gate
+
+Effective 2026-12-29 under Factoria proposal GIR-2026-12-29-02, every intake route now follows one opportunity-detail completion contract. Email, official-source discovery, recurring research, manual entry, imports, referrals, research handoffs, and corrections must all produce the stable production Record ID, canonical index row, official source link, production opportunity folder, packet folder, working analysis Doc, separated research-note sections, next-action details, copy-ready `@dw ` continuation command, status/triage/posture/blocker fields, and synchronized site card. The record is not complete until Drive, Doc, index, and site readback succeeds. Missing items must be shown as incomplete rather than inferred from browser-local state. See `governance/OPPORTUNITY_DETAIL_COMPLETION_STANDARD.md` for the required fields, recursive stage behavior, acceptance checks, and registered dependents.
