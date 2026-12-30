@@ -1,3 +1,4 @@
+<!-- Authoring contract: DWS-STD-001 v1.6. Render native headings, 11–12 pt body, ~1.15 spacing, visible paragraph/section separation. Each content placeholder expands to short paragraphs, bold labels, lists or readable tables, never one inline text block. Executive summary starts with Suggested Action, scores, reasons, blockers and next actions; separate each. Evidence links on separate lines; verify structure, spacing and anchor/link coverage before delivery. -->
 {{title_page}}
 # {{company_name}}
 ## Opportunity and teaming analysis

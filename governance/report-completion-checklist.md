@@ -41,3 +41,11 @@ Do not advance when required checks fail. Phase 2 canonical brand-profile govern
 - [ ] For an existing card, no stage-by-stage website mutation or readback required; analysis lives in Google Drive documents and authoritative index.
 - [ ] Existing card changed only with explicit owner request or necessary identity/essential-link correction, with readback and deduplication checks for that change.
 - [ ] Lack of website write access does not block evaluation stage completion after initial card creation when no card modification is needed.
+
+## Human-readable presentation gate (v1.6; all reader-facing documents)
+- [ ] Decision and immediate action are prominent; historical working stages clearly distinguished.
+- [ ] Native headings and body styles, readable 11–12 pt body, approximately 1.15 line spacing, 6–10 pt paragraph spacing, main and secondary heading separation; approved accessible branding.
+- [ ] Each requirement, risk, partner and action separated by paragraph, bold label, native list or table; no walls of text or pipe-delimited prose; longest substantive paragraphs checked (normally ≤100 words).
+- [ ] Source links separately identifiable; partner dossiers have clear labels and boundaries; continuation command visually distinct and copy-ready.
+- [ ] Native structure, styles, links and stable anchors read back; rendered preview checked where supported; any limitation recorded.
+- [ ] Formatting-only revisions preserve analytical content, evidence links and heading anchors; correct all readability failures before completion.

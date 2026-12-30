@@ -1,3 +1,4 @@
+<!-- DWS-STD-001 v1.6: use native hierarchy, generous spacing, labeled dossier fields and descriptive evidence links; never compress the entire candidate discussion into a single paragraph. For each candidate use a distinct native heading plus separate labeled paragraphs for disposition, identity/website, source and verification, relationship and capability, restrictions and unknowns, next action, and evidence (descriptive links on separate lines). Preserve all fields and stable anchors. -->
 # Appendix A — Extended Contractor and Partner Landscape
 
 {{company_name}} | {{opportunity_id}} | {{version}} | {{date}} | Internal use

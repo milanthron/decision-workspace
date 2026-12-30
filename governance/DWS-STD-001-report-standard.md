@@ -1,4 +1,4 @@
-# DWS-STD-001 — Analytical report standard v1.4
+# DWS-STD-001 — Analytical report standard v1.6
 Owner authorized; Factoria governed.
 
 ## Release v1.3 — 2026-11-30
@@ -38,7 +38,7 @@ Reports must distinguish the evidence classes above in prose, tables, or labels.
 - Appendix A is a separate native Google Doc in the opportunity packet, linked from the report and table of contents.
 
 ## Typography, spacing, links, and document control
-Use single line spacing within paragraphs and table cells, approximately one additional line between paragraphs, compact bullets, and clear distinction between primary headings, secondary headings, internal analytical subheadings, and body text. Avoid unnecessary whitespace. Do not use running header/footer background fills. Use descriptive clickable hyperlinks; retain full URLs only in machine-readable artifacts. Running headers and footers must contain useful, nonduplicative company/opportunity/document-control metadata. Use automatic page numbering where supported; disclose an environment limitation rather than inventing page numbers.
+Use the human-readable presentation gate in v1.6 for paragraph and heading spacing; compact bullets and accessible, visually distinct primary headings, secondary headings, internal analytical subheadings, and body text. Avoid crowding and unnecessary blank space. Do not use running header/footer background fills. Use descriptive clickable hyperlinks; retain full URLs only in machine-readable artifacts. Running headers and footers must contain useful, nonduplicative company/opportunity/document-control metadata. Use automatic page numbering where supported; disclose an environment limitation rather than inventing page numbers.
 
 ## Current Cintman reference design
 - Primary Navy: #16242C.
@@ -67,3 +67,12 @@ Owner clarification supersedes v1.4's requirement to update the DWS website afte
 
 ## Future website report-navigation enhancement (planned; not a current gate)
 Once the final formal analytical report is generated at the authorized completion/stop trigger, the website may expose a report table of contents with direct links to stable document section anchors (DWS-S01 through DWS-S13 and applicable registered subsections). Reuse the governed section-link registry and native Google Docs heading anchors; do not fabricate deep links or change section IDs. A website navigation panel may be separate from the initial intake card. Implement and test this as a future explicitly authorized website enhancement; do not make it a prerequisite for current ARGOS analysis, report generation, or stage closure. Until implemented, the initial card continues linking to the document/packet and the report's own linked table of contents provides navigation.
+
+## Release v1.6 — 2026-12-29: Human-readable presentation gate
+Owner-authorized formatting correction; applies to every reader-facing DW artifact (working analyses, formal reports, Appendix A, dossiers, briefs, and registers), not just the final report. This is a presentation-only extension: do not change score, evidence, disposition, stable IDs, section anchors, source links, permission boundaries, or history modes.
+
+- Use native title, heading 1/2/3, and body styles with an obvious visual hierarchy. Start with the decision/posture and action; label dated working-analysis stages and distinguish historic/superseded findings from current ones.
+- No wall-of-text sections: one idea per paragraph, typically 1–3 sentences and no more than 100 words except verbatim/source or copy-ready material. Break out each requirement, capability area, past-performance example, risk, partner, and action separately with meaningful bold labels, bullets or concise tables. Use native lists and tables where they improve scanning; no pipe-delimited prose or compressed inline lists.
+- Default native document body 11–12 pt, approximately 1.15 line spacing, 6–10 pt space after paragraphs; main headings 16–18 pt with 14–20 pt before and 8–10 pt after; subheadings 13–15 pt. Use approved brand typography and high-contrast colors; functional accessibility and readability take precedence over fitting more content on a page. Keep headings with their first paragraph; avoid widows/orphans and clipped table cells. Keep the linked TOC compact; preserve required title/TOC page breaks. Separate Appendix A dossiers with distinct headings/whitespace (page breaks when appropriate).
+- Place evidence as descriptive clickable links on separate lines or in an evidence table. Separate findings, proof, restrictions, unknowns, and next actions within every dossier. Put copy-ready workflow commands in visually distinct blocks without changing the command text.
+- Mandatory pre-delivery readback: inspect the generated native document’s paragraph/heading/list/table structure, spacing, type sizes, link coverage, and stable heading anchors. Spot-check decision summary, longest substantive paragraphs, evidence register, and sample dossier; preview rendered pages where available. Fix crowded sections, missing separators, weak hierarchy, or broken links before declaring completion. Verify text/facts and existing anchors/links were preserved on formatting-only revisions. Disclose preview limitations rather than claiming visual validation. Record the check and any exception in the manifest or working analysis. Apply to both interim and final documents; this gate is independent of site synchronization and existing approvals.
